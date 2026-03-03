@@ -1,0 +1,174 @@
+WiFi AP Localization Error Analysis
+Generated: 2026-02-19 12:21:38
+============================================================================================================================================
+
+AP Name              BSSID                Method                 Estimated (x,y)        True (x,y)         Error (m)   
+--------------------------------------------------------------------------------------------------------------------------------------------
+Galaxy               32:a0:09:cb:26:de    Least Squares          ( 25.783,  -8.834)     ( 26.20,  -9.77)   1.024       
+Galaxy               32:a0:09:cb:26:de    Top-K Centroid         ( 24.940,  -8.676)     ( 26.20,  -9.77)   1.668       
+Galaxy               32:a0:09:cb:26:de    Ensemble               ( 24.296,  -9.273)     ( 26.20,  -9.77)   1.968       
+Galaxy               32:a0:09:cb:26:de    Weighted Centroid      ( 24.330,  -8.579)     ( 26.20,  -9.77)   2.217       
+Galaxy               32:a0:09:cb:26:de    GP Regression          ( 24.336,  -8.376)     ( 26.20,  -9.77)   2.328       
+Galaxy               32:a0:09:cb:26:de    Triangulation          ( 24.297, -12.282)     ( 26.20,  -9.77)   3.152       
+Galaxy               32:a0:09:cb:26:de    Filtered LS+Huber      ( 22.088,  -8.888)     ( 26.20,  -9.77)   4.206       
+Galaxy               32:a0:09:cb:26:de    Global LS+Huber        (  3.892, -20.205)     ( 26.20,  -9.77)   24.628      
+Galaxy               32:a0:09:cb:26:de    LS + Huber             ( -1.112, -50.000)     ( 26.20,  -9.77)   48.625      
+Galaxy               32:a0:09:cb:26:de    LS + Huber + RAIM      (-23.948, -50.000)     ( 26.20,  -9.77)   64.291      
+Galaxy F62e1f3       6a:84:4f:ff:e4:0d    Top-K Centroid         ( 32.045, -12.973)     ( 31.90, -12.80)   0.226       
+Galaxy F62e1f3       6a:84:4f:ff:e4:0d    Weighted Centroid      ( 31.577, -12.025)     ( 31.90, -12.80)   0.840       
+Galaxy F62e1f3       6a:84:4f:ff:e4:0d    Global LS+Huber        ( 32.703, -12.511)     ( 31.90, -12.80)   0.853       
+Galaxy F62e1f3       6a:84:4f:ff:e4:0d    LS + Huber             ( 32.703, -12.511)     ( 31.90, -12.80)   0.854       
+Galaxy F62e1f3       6a:84:4f:ff:e4:0d    LS + Huber + RAIM      ( 32.703, -12.511)     ( 31.90, -12.80)   0.854       
+Galaxy F62e1f3       6a:84:4f:ff:e4:0d    Least Squares          ( 32.771, -12.519)     ( 31.90, -12.80)   0.916       
+Galaxy F62e1f3       6a:84:4f:ff:e4:0d    Ensemble               ( 33.011, -12.860)     ( 31.90, -12.80)   1.113       
+Galaxy F62e1f3       6a:84:4f:ff:e4:0d    Filtered LS+Huber      ( 33.192, -12.775)     ( 31.90, -12.80)   1.292       
+Galaxy F62e1f3       6a:84:4f:ff:e4:0d    GP Regression          ( 34.405, -12.681)     ( 31.90, -12.80)   2.508       
+Galaxy F62e1f3       6a:84:4f:ff:e4:0d    Triangulation          ( 35.000, -15.230)     ( 31.90, -12.80)   3.938       
+Galaxy_1395          aa:8e:83:15:c4:3d    GP Regression          (  5.220,   0.494)     (  5.66,   0.10)   0.591       
+Galaxy_1395          aa:8e:83:15:c4:3d    Top-K Centroid         (  4.919,   0.122)     (  5.66,   0.10)   0.742       
+Galaxy_1395          aa:8e:83:15:c4:3d    Filtered LS+Huber      (  5.062,  -1.079)     (  5.66,   0.10)   1.322       
+Galaxy_1395          aa:8e:83:15:c4:3d    Global LS+Huber        (  4.636,  -0.988)     (  5.66,   0.10)   1.495       
+Galaxy_1395          aa:8e:83:15:c4:3d    LS + Huber             (  4.636,  -0.988)     (  5.66,   0.10)   1.495       
+Galaxy_1395          aa:8e:83:15:c4:3d    LS + Huber + RAIM      (  4.636,  -0.988)     (  5.66,   0.10)   1.495       
+Galaxy_1395          aa:8e:83:15:c4:3d    Least Squares          (  4.384,  -0.863)     (  5.66,   0.10)   1.598       
+Galaxy_1395          aa:8e:83:15:c4:3d    Weighted Centroid      (  5.125,  -1.543)     (  5.66,   0.10)   1.728       
+Galaxy_1395          aa:8e:83:15:c4:3d    Ensemble               (  4.036,  -0.848)     (  5.66,   0.10)   1.880       
+Galaxy_1395          aa:8e:83:15:c4:3d    Triangulation          ( -2.291,  -1.799)     (  5.66,   0.10)   8.174       
+Laptop-123456        60:f2:62:40:da:5d    Top-K Centroid         ( 31.601, -13.065)     ( 31.70, -11.30)   1.767       
+Laptop-123456        60:f2:62:40:da:5d    Weighted Centroid      ( 29.457, -12.000)     ( 31.70, -11.30)   2.350       
+Laptop-123456        60:f2:62:40:da:5d    Triangulation          ( 29.380, -12.316)     ( 31.70, -11.30)   2.533       
+Laptop-123456        60:f2:62:40:da:5d    Ensemble               ( 30.513, -14.842)     ( 31.70, -11.30)   3.736       
+Laptop-123456        60:f2:62:40:da:5d    Filtered LS+Huber      ( 30.638, -15.394)     ( 31.70, -11.30)   4.230       
+Laptop-123456        60:f2:62:40:da:5d    LS + Huber             ( 30.683, -15.863)     ( 31.70, -11.30)   4.675       
+Laptop-123456        60:f2:62:40:da:5d    LS + Huber + RAIM      ( 30.683, -15.863)     ( 31.70, -11.30)   4.675       
+Laptop-123456        60:f2:62:40:da:5d    Global LS+Huber        ( 30.683, -15.863)     ( 31.70, -11.30)   4.675       
+Laptop-123456        60:f2:62:40:da:5d    GP Regression          ( 30.508, -16.558)     ( 31.70, -11.30)   5.392       
+Laptop-123456        60:f2:62:40:da:5d    Least Squares          ( 30.986, -16.655)     ( 31.70, -11.30)   5.402       
+Laptop-181938        40:c7:3c:8b:c8:79    Ensemble               (  2.327,  -0.350)     (  1.52,   0.01)   0.884       
+Laptop-181938        40:c7:3c:8b:c8:79    Global LS+Huber        (  2.005,  -0.783)     (  1.52,   0.01)   0.929       
+Laptop-181938        40:c7:3c:8b:c8:79    LS + Huber             (  2.005,  -0.783)     (  1.52,   0.01)   0.929       
+Laptop-181938        40:c7:3c:8b:c8:79    LS + Huber + RAIM      (  2.005,  -0.783)     (  1.52,   0.01)   0.929       
+Laptop-181938        40:c7:3c:8b:c8:79    Least Squares          (  2.130,  -0.788)     (  1.52,   0.01)   1.005       
+Laptop-181938        40:c7:3c:8b:c8:79    Top-K Centroid         (  2.527,  -0.223)     (  1.52,   0.01)   1.033       
+Laptop-181938        40:c7:3c:8b:c8:79    Weighted Centroid      (  3.383,  -2.161)     (  1.52,   0.01)   2.860       
+Laptop-181938        40:c7:3c:8b:c8:79    GP Regression          (  1.045,   3.068)     (  1.52,   0.01)   3.095       
+Laptop-181938        40:c7:3c:8b:c8:79    Triangulation          (  2.183,  -9.185)     (  1.52,   0.01)   9.218       
+Laptop-181938        40:c7:3c:8b:c8:79    Filtered LS+Huber      (  3.660,  20.000)     (  1.52,   0.01)   20.104      
+unitree-laptop       b0:35:9f:8a:3a:a9    GP Regression          ( 16.179,  -7.737)     ( 16.90,  -9.84)   2.223       
+unitree-laptop       b0:35:9f:8a:3a:a9    LS + Huber             ( 15.586,  -7.250)     ( 16.90,  -9.84)   2.904       
+unitree-laptop       b0:35:9f:8a:3a:a9    LS + Huber + RAIM      ( 15.586,  -7.250)     ( 16.90,  -9.84)   2.904       
+unitree-laptop       b0:35:9f:8a:3a:a9    Weighted Centroid      ( 15.412,  -7.328)     ( 16.90,  -9.84)   2.920       
+unitree-laptop       b0:35:9f:8a:3a:a9    Least Squares          ( 15.289,  -7.141)     ( 16.90,  -9.84)   3.144       
+unitree-laptop       b0:35:9f:8a:3a:a9    Ensemble               ( 14.980,  -7.206)     ( 16.90,  -9.84)   3.259       
+unitree-laptop       b0:35:9f:8a:3a:a9    Global LS+Huber        ( 15.063,  -7.033)     ( 16.90,  -9.84)   3.355       
+unitree-laptop       b0:35:9f:8a:3a:a9    Filtered LS+Huber      ( 14.916,  -6.969)     ( 16.90,  -9.84)   3.490       
+unitree-laptop       b0:35:9f:8a:3a:a9    Top-K Centroid         ( 14.881,  -6.988)     ( 16.90,  -9.84)   3.494       
+unitree-laptop       b0:35:9f:8a:3a:a9    Triangulation          ( 11.910,  -7.157)     ( 16.90,  -9.84)   5.665       
+
+============================================================================================================================================
+Summary per AP (best → worst)
+============================================================================================================================================
+
+
+Galaxy F62e1f3 (6a:84:4f:ff:e4:0d)  —  True: (31.90, -12.80)
+  Rank   Method                 Error (m)   
+  --------------------------------------------
+  1      Top-K Centroid         0.226       
+  2      Weighted Centroid      0.840       
+  3      Global LS+Huber        0.853       
+  4      LS + Huber             0.854       
+  5      LS + Huber + RAIM      0.854       
+  6      Least Squares          0.916       
+  7      Ensemble               1.113       
+  8      Filtered LS+Huber      1.292       
+  9      GP Regression          2.508       
+  10     Triangulation          3.938       
+
+Laptop-123456 (60:f2:62:40:da:5d)  —  True: (31.70, -11.30)
+  Rank   Method                 Error (m)   
+  --------------------------------------------
+  1      Top-K Centroid         1.767       
+  2      Weighted Centroid      2.350       
+  3      Triangulation          2.533       
+  4      Ensemble               3.736       
+  5      Filtered LS+Huber      4.230       
+  6      LS + Huber             4.675       
+  7      LS + Huber + RAIM      4.675       
+  8      Global LS+Huber        4.675       
+  9      GP Regression          5.392       
+  10     Least Squares          5.402       
+
+unitree-laptop (b0:35:9f:8a:3a:a9)  —  True: (16.90, -9.84)
+  Rank   Method                 Error (m)   
+  --------------------------------------------
+  1      GP Regression          2.223       
+  2      LS + Huber             2.904       
+  3      LS + Huber + RAIM      2.904       
+  4      Weighted Centroid      2.920       
+  5      Least Squares          3.144       
+  6      Ensemble               3.259       
+  7      Global LS+Huber        3.355       
+  8      Filtered LS+Huber      3.490       
+  9      Top-K Centroid         3.494       
+  10     Triangulation          5.665       
+
+Galaxy_1395 (aa:8e:83:15:c4:3d)  —  True: (5.66, 0.10)
+  Rank   Method                 Error (m)   
+  --------------------------------------------
+  1      GP Regression          0.591       
+  2      Top-K Centroid         0.742       
+  3      Filtered LS+Huber      1.322       
+  4      Global LS+Huber        1.495       
+  5      LS + Huber             1.495       
+  6      LS + Huber + RAIM      1.495       
+  7      Least Squares          1.598       
+  8      Weighted Centroid      1.728       
+  9      Ensemble               1.880       
+  10     Triangulation          8.174       
+
+Laptop-181938 (40:c7:3c:8b:c8:79)  —  True: (1.52, 0.01)
+  Rank   Method                 Error (m)   
+  --------------------------------------------
+  1      Ensemble               0.884       
+  2      Global LS+Huber        0.929       
+  3      LS + Huber             0.929       
+  4      LS + Huber + RAIM      0.929       
+  5      Least Squares          1.005       
+  6      Top-K Centroid         1.033       
+  7      Weighted Centroid      2.860       
+  8      GP Regression          3.095       
+  9      Triangulation          9.218       
+  10     Filtered LS+Huber      20.104      
+
+Galaxy (32:a0:09:cb:26:de)  —  True: (26.20, -9.77)
+  Rank   Method                 Error (m)   
+  --------------------------------------------
+  1      Least Squares          1.024       
+  2      Top-K Centroid         1.668       
+  3      Ensemble               1.968       
+  4      Weighted Centroid      2.217       
+  5      GP Regression          2.328       
+  6      Triangulation          3.152       
+  7      Filtered LS+Huber      4.206       
+  8      Global LS+Huber        24.628      
+  9      LS + Huber             48.625      
+  10     LS + Huber + RAIM      64.291      
+
+============================================================================================================================================
+Overall Statistics
+  Mean error:   5.030 m
+  Median error: 2.339 m
+  Min error:    0.226 m
+  Max error:    64.291 m
+
+  Method Ranking (avg error across 3 APs):
+    1. Top-K Centroid         1.488 m
+    2. Ensemble               2.140 m
+    3. Weighted Centroid      2.153 m
+    4. Least Squares          2.181 m
+    5. GP Regression          2.689 m
+    6. Triangulation          5.447 m
+    7. Filtered LS+Huber      5.774 m
+    8. Global LS+Huber        5.989 m
+    9. LS + Huber             9.914 m
+    10. LS + Huber + RAIM      12.525 m

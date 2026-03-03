@@ -1,0 +1,5 @@
+algorithm,mean_err_m,median_err_m,std_err_m,pct_under_1m,pct_under_2m,n_sessions
+ExpWCL,2.713,1.62,3.486,32.3,61.3,62
+Ensemble,2.671,1.767,3.302,27.4,59.7,62
+WCL,2.748,1.951,3.214,21.0,53.2,62
+LS_Huber,3.988,3.408,4.053,19.4,33.9,62

@@ -1,0 +1,243 @@
+WiFi AP Location Refinement (Pinpoint Localization)
+Generated: 2026-02-19 11:37:27
+========================================================================================================================
+
+BSSID                SSID                           Method                 Position (x, y)        Measurements  
+------------------------------------------------------------------------------------------------------------------------
+00:a3:8e:67:9b:c0    BGU-WIFI                       Least Squares          (  28.578,    3.903)   11            
+00:a3:8e:67:9b:c0    BGU-WIFI                       LS + Huber             (  28.164,    4.425)   11            
+00:a3:8e:67:9b:c0    BGU-WIFI                       LS + Huber + RAIM      (  28.164,    4.425)   11            
+00:a3:8e:67:9b:c1    eduroam                        Least Squares          (  29.209,    6.513)   14            
+00:a3:8e:67:9b:c1    eduroam                        LS + Huber             (  28.178,    4.563)   14            
+00:a3:8e:67:9b:c1    eduroam                        LS + Huber + RAIM      (  28.178,    4.563)   14            
+00:a3:8e:67:9b:c2    SOP                            Least Squares          (  29.020,    5.171)   14            
+00:a3:8e:67:9b:c2    SOP                            LS + Huber             (  28.554,    4.043)   14            
+00:a3:8e:67:9b:c2    SOP                            LS + Huber + RAIM      (  28.554,    4.043)   14            
+00:a3:8e:67:9b:c3    just4visitors                  Least Squares          (  30.326,    7.553)   17            
+00:a3:8e:67:9b:c3    just4visitors                  LS + Huber             (  30.433,    7.925)   17            
+00:a3:8e:67:9b:c3    just4visitors                  LS + Huber + RAIM      (  30.433,    7.925)   17            
+00:a3:8e:67:9b:ca    iotred                         Least Squares          (  30.332,    6.024)   14            
+00:a3:8e:67:9b:ca    iotred                         LS + Huber             (  30.485,    6.212)   14            
+00:a3:8e:67:9b:ca    iotred                         LS + Huber + RAIM      (  30.485,    6.212)   14            
+04:01:a1:90:f9:b8    LNWork                         Least Squares          (  -1.747,  -14.654)   13            
+04:01:a1:90:f9:b8    LNWork                         LS + Huber             (  -1.261,  -15.140)   13            
+04:01:a1:90:f9:b8    LNWork                         LS + Huber + RAIM      (  -1.261,  -15.140)   13            
+10:62:eb:75:5f:96    CBG                            Least Squares          (  21.878,  -25.249)   22            
+10:62:eb:75:5f:96    CBG                            LS + Huber             (  22.754,  -23.909)   22            
+10:62:eb:75:5f:96    CBG                            LS + Huber + RAIM      (  23.219,  -23.042)   22            
+12:59:bb:ae:03:ca    S25ARA Edge                    Least Squares          (  33.283,   -1.711)   10            
+12:59:bb:ae:03:ca    S25ARA Edge                    LS + Huber             (  33.284,   -1.712)   10            
+12:59:bb:ae:03:ca    S25ARA Edge                    LS + Huber + RAIM      (  33.284,   -1.712)   10            
+14:91:82:71:b2:01    \x00\x00\x00\x00\x00\x00\x00   Least Squares          (   3.309,   -1.111)   11            
+14:91:82:71:b2:01    \x00\x00\x00\x00\x00\x00\x00   LS + Huber             (   3.309,   -1.111)   11            
+14:91:82:71:b2:01    \x00\x00\x00\x00\x00\x00\x00   LS + Huber + RAIM      (   3.309,   -1.111)   11            
+14:ae:db:be:c2:f2    HILANBR                        Least Squares          (   4.082,    5.491)   14            
+14:ae:db:be:c2:f2    HILANBR                        LS + Huber             (   4.082,    5.491)   14            
+14:ae:db:be:c2:f2    HILANBR                        LS + Huber + RAIM      (   4.082,    5.491)   14            
+28:ee:52:33:6f:70    yoyonet                        Least Squares          (  18.582,  -11.125)   26            
+28:ee:52:33:6f:70    yoyonet                        LS + Huber             (  13.838,  -18.532)   26            
+28:ee:52:33:6f:70    yoyonet                        LS + Huber + RAIM      (  13.838,  -18.532)   26            
+2c:58:b9:08:f0:a3    DIRECT-A2-HP DeskJet 2800 series Least Squares          (   4.143,  -14.854)   28            
+2c:58:b9:08:f0:a3    DIRECT-A2-HP DeskJet 2800 series LS + Huber             (   4.288,  -14.575)   28            
+2c:58:b9:08:f0:a3    DIRECT-A2-HP DeskJet 2800 series LS + Huber + RAIM      (   4.288,  -14.575)   28            
+32:13:8b:5e:8d:0c    DIRECT-0C-HP Laser 137fnw      Least Squares          (   6.139,   -4.271)   38            
+32:13:8b:5e:8d:0c    DIRECT-0C-HP Laser 137fnw      LS + Huber             (   5.617,   -4.165)   38            
+32:13:8b:5e:8d:0c    DIRECT-0C-HP Laser 137fnw      LS + Huber + RAIM      (   5.617,   -4.165)   38            
+32:a0:09:cb:26:de    Galaxy                         Least Squares          (  29.395,  -15.920)   25            
+32:a0:09:cb:26:de    Galaxy                         LS + Huber             (  29.472,  -15.614)   25            
+32:a0:09:cb:26:de    Galaxy                         LS + Huber + RAIM      (  29.472,  -15.614)   25            
+32:a0:09:cb:26:de    Galaxy                         Filtered LS+Huber      (  28.225,  -18.468)   25            
+32:a0:09:cb:26:de    Galaxy                         Global LS+Huber        (  29.890,  -17.037)   25            
+40:c7:3c:8b:c8:79    Laptop-181938                  Least Squares          (  -0.099,   -0.317)   14            
+40:c7:3c:8b:c8:79    Laptop-181938                  LS + Huber             (  -0.484,   -0.379)   14            
+40:c7:3c:8b:c8:79    Laptop-181938                  LS + Huber + RAIM      (  -0.484,   -0.379)   14            
+40:c7:3c:8b:c8:79    Laptop-181938                  Filtered LS+Huber      (   1.782,    6.018)   14            
+40:c7:3c:8b:c8:79    Laptop-181938                  Global LS+Huber        (   2.126,    5.936)   14            
+48:ee:0c:3e:af:e4    ECI Building 4-2               Least Squares          (  17.514,   -3.414)   33            
+48:ee:0c:3e:af:e4    ECI Building 4-2               LS + Huber             (  17.363,   -4.238)   33            
+48:ee:0c:3e:af:e4    ECI Building 4-2               LS + Huber + RAIM      (  17.363,   -4.238)   33            
+4c:77:6d:dd:66:40    BGU-WIFI                       Least Squares          (  21.284,  -12.224)   11            
+4c:77:6d:dd:66:40    BGU-WIFI                       LS + Huber             (  21.283,  -12.224)   11            
+4c:77:6d:dd:66:40    BGU-WIFI                       LS + Huber + RAIM      (  21.283,  -12.224)   11            
+4c:77:6d:dd:66:41    eduroam                        Least Squares          (  21.365,  -12.689)   14            
+4c:77:6d:dd:66:41    eduroam                        LS + Huber             (  21.289,  -12.714)   14            
+4c:77:6d:dd:66:41    eduroam                        LS + Huber + RAIM      (  21.289,  -12.714)   14            
+4c:77:6d:dd:66:42    SOP                            Least Squares          (  21.299,  -11.982)   14            
+4c:77:6d:dd:66:42    SOP                            LS + Huber             (  21.299,  -11.982)   14            
+4c:77:6d:dd:66:42    SOP                            LS + Huber + RAIM      (  21.299,  -11.982)   14            
+4c:77:6d:dd:66:43    just4visitors                  Least Squares          (  20.237,  -17.897)   13            
+4c:77:6d:dd:66:43    just4visitors                  LS + Huber             (  20.237,  -17.897)   13            
+4c:77:6d:dd:66:43    just4visitors                  LS + Huber + RAIM      (  20.237,  -17.897)   13            
+4c:77:6d:dd:66:4a    iotred                         Least Squares          (  20.453,  -12.913)   14            
+4c:77:6d:dd:66:4a    iotred                         LS + Huber             (  20.536,  -12.689)   14            
+4c:77:6d:dd:66:4a    iotred                         LS + Huber + RAIM      (  20.536,  -12.689)   14            
+4c:77:6d:dd:ae:40    BGU-WIFI                       Least Squares          (   2.583,    4.835)   22            
+4c:77:6d:dd:ae:40    BGU-WIFI                       LS + Huber             (   2.011,    4.521)   22            
+4c:77:6d:dd:ae:40    BGU-WIFI                       LS + Huber + RAIM      (   2.011,    4.521)   22            
+4c:77:6d:dd:ae:41    eduroam                        Least Squares          (   2.094,    7.292)   23            
+4c:77:6d:dd:ae:41    eduroam                        LS + Huber             (   2.096,    7.293)   23            
+4c:77:6d:dd:ae:41    eduroam                        LS + Huber + RAIM      (   2.096,    7.293)   23            
+4c:77:6d:dd:ae:42    SOP                            Least Squares          (   2.284,    7.876)   26            
+4c:77:6d:dd:ae:42    SOP                            LS + Huber             (   2.068,    8.184)   26            
+4c:77:6d:dd:ae:42    SOP                            LS + Huber + RAIM      (   2.068,    8.184)   26            
+4c:77:6d:dd:ae:43    just4visitors                  Least Squares          (   0.846,    8.237)   25            
+4c:77:6d:dd:ae:43    just4visitors                  LS + Huber             (   0.984,    8.030)   25            
+4c:77:6d:dd:ae:43    just4visitors                  LS + Huber + RAIM      (   0.984,    8.030)   25            
+4c:77:6d:dd:ae:4a    iotred                         Least Squares          (   1.411,    7.771)   29            
+4c:77:6d:dd:ae:4a    iotred                         LS + Huber             (   1.169,    7.867)   29            
+4c:77:6d:dd:ae:4a    iotred                         LS + Huber + RAIM      (   1.169,    7.867)   29            
+4c:bc:98:14:69:df    BOON_1469DF                    Least Squares          (   2.566,   -3.106)   18            
+4c:bc:98:14:69:df    BOON_1469DF                    LS + Huber             (   2.849,   -3.076)   18            
+4c:bc:98:14:69:df    BOON_1469DF                    LS + Huber + RAIM      (   2.849,   -3.076)   18            
+5e:60:ba:4a:ad:85    DIRECT-85-HP OfficeJet Pro 7740 Least Squares          (  32.918,  -14.985)   7             
+5e:60:ba:4a:ad:85    DIRECT-85-HP OfficeJet Pro 7740 LS + Huber             (  32.918,  -14.985)   7             
+5e:60:ba:4a:ad:85    DIRECT-85-HP OfficeJet Pro 7740 LS + Huber + RAIM      (  32.918,  -14.985)   7             
+60:f2:62:40:da:5d    Laptop-123456                  Least Squares          (  34.259,  -17.034)   32            
+60:f2:62:40:da:5d    Laptop-123456                  LS + Huber             (  34.075,  -16.621)   32            
+60:f2:62:40:da:5d    Laptop-123456                  LS + Huber + RAIM      (  33.909,  -16.484)   32            
+60:f2:62:40:da:5d    Laptop-123456                  Filtered LS+Huber      (  33.982,  -17.066)   32            
+60:f2:62:40:da:5d    Laptop-123456                  Global LS+Huber        (  34.075,  -16.621)   32            
+6a:19:8d:8e:82:b0    AndroidN                       Least Squares          (   5.160,   -1.904)   5             
+6a:19:8d:8e:82:b0    AndroidN                       LS + Huber             (   5.160,   -1.904)   5             
+6a:19:8d:8e:82:b0    AndroidN                       LS + Huber + RAIM      (   5.160,   -1.904)   5             
+6a:84:4f:ff:e4:0d    Galaxy F62e1f3                 Least Squares          (  31.615,  -15.292)   31            
+6a:84:4f:ff:e4:0d    Galaxy F62e1f3                 LS + Huber             (  31.305,  -15.193)   31            
+6a:84:4f:ff:e4:0d    Galaxy F62e1f3                 LS + Huber + RAIM      (  31.305,  -15.193)   31            
+6a:84:4f:ff:e4:0d    Galaxy F62e1f3                 Filtered LS+Huber      (  31.767,  -15.962)   31            
+6a:84:4f:ff:e4:0d    Galaxy F62e1f3                 Global LS+Huber        (  31.305,  -15.193)   31            
+70:4c:a5:60:6a:88                                   Least Squares          (  27.194,   -8.276)   7             
+70:4c:a5:60:6a:88                                   LS + Huber             (  27.193,   -8.283)   7             
+70:4c:a5:60:6a:88                                   LS + Huber + RAIM      (  27.193,   -8.283)   7             
+70:4c:a5:60:6a:8a    Ribbon-Guest                   Least Squares          (  18.660,   -7.580)   6             
+70:4c:a5:60:6a:8a    Ribbon-Guest                   LS + Huber             (  15.559,   -7.060)   6             
+70:4c:a5:60:6a:8a    Ribbon-Guest                   LS + Huber + RAIM      (  15.559,   -7.060)   6             
+70:4c:a5:60:6a:8b                                   Least Squares          (  12.213,   -1.433)   4             
+70:4c:a5:60:6a:8b                                   LS + Huber             (  11.001,  -12.098)   4             
+70:4c:a5:60:6a:8b                                   LS + Huber + RAIM      (  11.001,  -12.098)   4             
+70:4c:a5:60:82:88                                   Least Squares          (  20.313,    7.259)   14            
+70:4c:a5:60:82:88                                   LS + Huber             (  20.743,    7.129)   14            
+70:4c:a5:60:82:88                                   LS + Huber + RAIM      (  20.743,    7.129)   14            
+70:4c:a5:60:82:89    RBBN-WIFI                      Least Squares          (  24.750,   -4.717)   14            
+70:4c:a5:60:82:89    RBBN-WIFI                      LS + Huber             (  25.255,   -4.693)   14            
+70:4c:a5:60:82:89    RBBN-WIFI                      LS + Huber + RAIM      (  25.255,   -4.693)   14            
+70:4c:a5:60:82:8a    Ribbon-Guest                   Least Squares          (  21.901,   10.383)   13            
+70:4c:a5:60:82:8a    Ribbon-Guest                   LS + Huber             (  21.793,   10.551)   13            
+70:4c:a5:60:82:8a    Ribbon-Guest                   LS + Huber + RAIM      (  21.793,   10.551)   13            
+70:4c:a5:60:82:8b                                   Least Squares          (  23.350,    8.401)   12            
+70:4c:a5:60:82:8b                                   LS + Huber             (  23.280,    8.575)   12            
+70:4c:a5:60:82:8b                                   LS + Huber + RAIM      (  23.280,    8.575)   12            
+70:4c:a5:60:84:38                                   Least Squares          (  23.291,  -20.111)   12            
+70:4c:a5:60:84:38                                   LS + Huber             (  23.001,  -19.809)   12            
+70:4c:a5:60:84:38                                   LS + Huber + RAIM      (  23.001,  -19.809)   12            
+70:4c:a5:60:84:39    RBBN-WIFI                      Least Squares          (  26.189,  -12.276)   13            
+70:4c:a5:60:84:39    RBBN-WIFI                      LS + Huber             (  58.927,  -50.000)   13            
+70:4c:a5:60:84:39    RBBN-WIFI                      LS + Huber + RAIM      (  58.927,  -50.000)   13            
+70:4c:a5:60:84:3a    Ribbon-Guest                   Least Squares          (  24.465,  -26.069)   12            
+70:4c:a5:60:84:3a    Ribbon-Guest                   LS + Huber             (  24.465,  -26.070)   12            
+70:4c:a5:60:84:3a    Ribbon-Guest                   LS + Huber + RAIM      (  24.465,  -26.070)   12            
+70:4c:a5:60:84:3b                                   Least Squares          (  27.124,  -12.227)   13            
+70:4c:a5:60:84:3b                                   LS + Huber             (  26.041,  -12.456)   13            
+70:4c:a5:60:84:3b                                   LS + Huber + RAIM      (  26.041,  -12.456)   13            
+70:4c:a5:60:88:a0                                   Least Squares          (   6.682,   -5.707)   24            
+70:4c:a5:60:88:a0                                   LS + Huber             (   6.570,   -5.766)   24            
+70:4c:a5:60:88:a0                                   LS + Huber + RAIM      (   6.570,   -5.766)   24            
+70:4c:a5:60:88:a1    RBBN-WIFI                      Least Squares          (   6.678,   -2.265)   27            
+70:4c:a5:60:88:a1    RBBN-WIFI                      LS + Huber             (   5.526,   -3.856)   27            
+70:4c:a5:60:88:a1    RBBN-WIFI                      LS + Huber + RAIM      (   5.526,   -3.856)   27            
+70:4c:a5:60:88:a2    Ribbon-Guest                   Least Squares          (   5.261,   -5.720)   20            
+70:4c:a5:60:88:a2    Ribbon-Guest                   LS + Huber             (   6.027,   -6.620)   20            
+70:4c:a5:60:88:a2    Ribbon-Guest                   LS + Huber + RAIM      (   6.027,   -6.620)   20            
+70:4c:a5:60:88:a3                                   Least Squares          (  17.113,   -1.872)   21            
+70:4c:a5:60:88:a3                                   LS + Huber             (  20.719,   20.000)   21            
+70:4c:a5:60:88:a3                                   LS + Huber + RAIM      (  20.719,   20.000)   21            
+70:4c:a5:60:89:18                                   Least Squares          (  14.476,    0.297)   8             
+70:4c:a5:60:89:18                                   LS + Huber             (  15.723,   -0.595)   8             
+70:4c:a5:60:89:18                                   LS + Huber + RAIM      (  15.723,   -0.595)   8             
+70:4c:a5:60:89:19    RBBN-WIFI                      Least Squares          (   8.680,   -3.754)   18            
+70:4c:a5:60:89:19    RBBN-WIFI                      LS + Huber             (  12.074,  -15.829)   18            
+70:4c:a5:60:89:19    RBBN-WIFI                      LS + Huber + RAIM      (  12.074,  -15.829)   18            
+70:4c:a5:60:89:1a    Ribbon-Guest                   Least Squares          (   9.621,   20.000)   13            
+70:4c:a5:60:89:1a    Ribbon-Guest                   LS + Huber             (  10.352,   20.000)   13            
+70:4c:a5:60:89:1a    Ribbon-Guest                   LS + Huber + RAIM      (  10.352,   20.000)   13            
+70:4c:a5:60:89:1b                                   Least Squares          (   9.687,   -3.815)   14            
+70:4c:a5:60:89:1b                                   LS + Huber             (   9.687,   -3.815)   14            
+70:4c:a5:60:89:1b                                   LS + Huber + RAIM      (   9.687,   -3.815)   14            
+70:4c:a5:60:89:d8                                   Least Squares          (  -4.695,    0.999)   21            
+70:4c:a5:60:89:d8                                   LS + Huber             (  -4.624,    0.933)   21            
+70:4c:a5:60:89:d8                                   LS + Huber + RAIM      (  -9.790,   10.112)   21            
+70:4c:a5:60:89:d9    RBBN-WIFI                      Least Squares          (  -5.860,   -5.013)   19            
+70:4c:a5:60:89:d9    RBBN-WIFI                      LS + Huber             (  -6.410,   -5.092)   19            
+70:4c:a5:60:89:d9    RBBN-WIFI                      LS + Huber + RAIM      (  -6.410,   -5.092)   19            
+70:4c:a5:60:89:da    Ribbon-Guest                   Least Squares          ( -10.018,   -3.835)   21            
+70:4c:a5:60:89:da    Ribbon-Guest                   LS + Huber             (  -9.219,   -2.873)   21            
+70:4c:a5:60:89:da    Ribbon-Guest                   LS + Huber + RAIM      (  -8.523,   -2.499)   21            
+70:4c:a5:60:89:db                                   Least Squares          ( -13.748,   -6.584)   16            
+70:4c:a5:60:89:db                                   LS + Huber             ( -11.274,   -3.174)   16            
+70:4c:a5:60:89:db                                   LS + Huber + RAIM      ( -11.274,   -3.174)   16            
+70:4c:a5:60:8a:98                                   Least Squares          (   4.508,   12.674)   10            
+70:4c:a5:60:8a:98                                   LS + Huber             (   4.127,   13.114)   10            
+70:4c:a5:60:8a:98                                   LS + Huber + RAIM      (   4.127,   13.114)   10            
+70:4c:a5:60:8a:99    RBBN-WIFI                      Least Squares          (   1.469,   14.795)   16            
+70:4c:a5:60:8a:99    RBBN-WIFI                      LS + Huber             (   1.718,   15.104)   16            
+70:4c:a5:60:8a:99    RBBN-WIFI                      LS + Huber + RAIM      (   1.718,   15.104)   16            
+70:4c:a5:60:8a:9a    Ribbon-Guest                   Least Squares          (   0.830,   12.132)   17            
+70:4c:a5:60:8a:9a    Ribbon-Guest                   LS + Huber             (   0.266,    0.937)   17            
+70:4c:a5:60:8a:9a    Ribbon-Guest                   LS + Huber + RAIM      (   0.266,    0.937)   17            
+70:4c:a5:60:8a:9b                                   Least Squares          (  -0.542,    0.808)   16            
+70:4c:a5:60:8a:9b                                   LS + Huber             (  -6.806,   20.000)   16            
+70:4c:a5:60:8a:9b                                   LS + Huber + RAIM      (  -6.806,   20.000)   16            
+70:4c:a5:60:8c:48                                   Least Squares          ( -11.901,  -50.000)   7             
+70:4c:a5:60:8c:48                                   LS + Huber             ( -11.901,  -50.000)   7             
+70:4c:a5:60:8c:48                                   LS + Huber + RAIM      ( -11.901,  -50.000)   7             
+70:4c:a5:60:8c:49    RBBN-WIFI                      Least Squares          (   7.206,  -17.284)   14            
+70:4c:a5:60:8c:49    RBBN-WIFI                      LS + Huber             (   7.305,  -16.962)   14            
+70:4c:a5:60:8c:49    RBBN-WIFI                      LS + Huber + RAIM      (   7.305,  -16.962)   14            
+70:4c:a5:60:8c:4a    Ribbon-Guest                   Least Squares          (  12.791,  -36.815)   13            
+70:4c:a5:60:8c:4a    Ribbon-Guest                   LS + Huber             (  12.789,  -36.812)   13            
+70:4c:a5:60:8c:4a    Ribbon-Guest                   LS + Huber + RAIM      (  12.789,  -36.812)   13            
+70:4c:a5:60:8c:4b                                   Least Squares          (   1.354,   -6.915)   10            
+70:4c:a5:60:8c:4b                                   LS + Huber             ( -20.373,   -6.155)   10            
+70:4c:a5:60:8c:4b                                   LS + Huber + RAIM      ( -20.373,   -6.155)   10            
+70:4c:a5:64:ad:a8    Ribbon-Guest                   Least Squares          (  30.592,  -11.291)   11            
+70:4c:a5:64:ad:a8    Ribbon-Guest                   LS + Huber             (  30.592,  -11.291)   11            
+70:4c:a5:64:ad:a8    Ribbon-Guest                   LS + Huber + RAIM      (  30.592,  -11.291)   11            
+70:4c:a5:64:ad:a9    RBBN-WIFI                      Least Squares          (  45.784,   -6.514)   8             
+70:4c:a5:64:ad:a9    RBBN-WIFI                      LS + Huber             (  45.784,   -6.514)   8             
+70:4c:a5:64:ad:a9    RBBN-WIFI                      LS + Huber + RAIM      (  45.784,   -6.514)   8             
+70:4c:a5:64:ad:ab                                   Least Squares          (  37.901,   -6.512)   9             
+70:4c:a5:64:ad:ab                                   LS + Huber             (  37.901,   -6.512)   9             
+70:4c:a5:64:ad:ab                                   LS + Huber + RAIM      (  37.901,   -6.512)   9             
+70:4c:a5:64:be:10    SYNERGY-Guest                  Least Squares          (   0.389,  -15.543)   29            
+70:4c:a5:64:be:10    SYNERGY-Guest                  LS + Huber             (  -0.077,  -14.707)   29            
+70:4c:a5:64:be:10    SYNERGY-Guest                  LS + Huber + RAIM      (  -0.077,  -14.707)   29            
+70:4c:a5:64:be:15    SYNERGY-Mng                    Least Squares          (  -0.817,  -10.905)   27            
+70:4c:a5:64:be:15    SYNERGY-Mng                    LS + Huber             (  -0.854,  -11.547)   27            
+70:4c:a5:64:be:15    SYNERGY-Mng                    LS + Huber + RAIM      (   1.527,   -3.904)   27            
+8c:fd:de:15:26:94    EnterB7                        Least Squares          (   1.100,  -19.198)   7             
+8c:fd:de:15:26:94    EnterB7                        LS + Huber             (   1.100,  -19.197)   7             
+8c:fd:de:15:26:94    EnterB7                        LS + Huber + RAIM      (   1.100,  -19.197)   7             
+98:de:d0:d0:b0:f0                                   Least Squares          (  44.816,   -3.545)   30            
+98:de:d0:d0:b0:f0                                   LS + Huber             (  29.230,   -6.038)   30            
+98:de:d0:d0:b0:f0                                   LS + Huber + RAIM      (  29.230,   -6.038)   30            
+a2:9f:10:93:53:a3    DIRECT-P5Xerox (R) B235 MF-5cac Least Squares          (  30.477,  -17.611)   17            
+a2:9f:10:93:53:a3    DIRECT-P5Xerox (R) B235 MF-5cac LS + Huber             (  30.386,  -15.975)   17            
+a2:9f:10:93:53:a3    DIRECT-P5Xerox (R) B235 MF-5cac LS + Huber + RAIM      (  30.386,  -15.975)   17            
+aa:8e:83:15:c4:3d    Galaxy_1395                    Least Squares          (   5.521,   -2.897)   26            
+aa:8e:83:15:c4:3d    Galaxy_1395                    LS + Huber             (   5.757,   -3.194)   26            
+aa:8e:83:15:c4:3d    Galaxy_1395                    LS + Huber + RAIM      (   5.757,   -3.194)   26            
+aa:8e:83:15:c4:3d    Galaxy_1395                    Filtered LS+Huber      (   6.512,   -3.409)   26            
+aa:8e:83:15:c4:3d    Galaxy_1395                    Global LS+Huber        (   5.757,   -3.194)   26            
+b0:35:9f:8a:3a:a9    unitree-laptop                 Least Squares          (  18.797,  -10.863)   12            
+b0:35:9f:8a:3a:a9    unitree-laptop                 LS + Huber             (  18.797,  -10.863)   12            
+b0:35:9f:8a:3a:a9    unitree-laptop                 LS + Huber + RAIM      (  18.797,  -10.863)   12            
+b0:35:9f:8a:3a:a9    unitree-laptop                 Filtered LS+Huber      (  18.774,  -10.847)   12            
+b0:35:9f:8a:3a:a9    unitree-laptop                 Global LS+Huber        (  18.797,  -10.863)   12            
+ca:c9:a3:8a:0d:e6    ESP-8A0DE6                     Least Squares          (   3.976,    9.503)   8             
+ca:c9:a3:8a:0d:e6    ESP-8A0DE6                     LS + Huber             (   3.976,    9.503)   8             
+ca:c9:a3:8a:0d:e6    ESP-8A0DE6                     LS + Huber + RAIM      (   3.976,    9.503)   8             
+d8:0d:17:7f:4d:4e    TP-Link_4D4E                   Least Squares          ( -13.113,  -50.000)   12            
+d8:0d:17:7f:4d:4e    TP-Link_4D4E                   LS + Huber             ( -13.112,  -50.000)   12            
+d8:0d:17:7f:4d:4e    TP-Link_4D4E                   LS + Huber + RAIM      ( -13.112,  -50.000)   12            
+e4:6f:13:71:c7:2a    ECI-BS-LAB                     Least Squares          (  25.241,   12.780)   20            
+e4:6f:13:71:c7:2a    ECI-BS-LAB                     LS + Huber             (  26.110,   12.824)   20            
+e4:6f:13:71:c7:2a    ECI-BS-LAB                     LS + Huber + RAIM      (  26.110,   12.824)   20            

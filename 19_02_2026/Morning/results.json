@@ -1,0 +1,2477 @@
+{
+  "timestamp": "2026-02-19T11:37:31.871919",
+  "target_aps": {
+    "6a:84:4f:ff:e4:0d": {
+      "name": "Galaxy F62e1f3",
+      "true_x": 31.9,
+      "true_y": -12.8,
+      "estimates": {
+        "Weighted Centroid": {
+          "x": 30.4732,
+          "y": -12.4844,
+          "error_m": 1.4613
+        },
+        "Top-K Centroid": {
+          "x": 31.6975,
+          "y": -13.1573,
+          "error_m": 0.4107
+        },
+        "Triangulation": {
+          "x": 32.7505,
+          "y": -17.3058,
+          "error_m": 4.5854
+        },
+        "GP Regression": {
+          "x": 34.461,
+          "y": -17.205,
+          "error_m": 5.0954
+        },
+        "Least Squares": {
+          "x": 31.6145,
+          "y": -15.2918,
+          "error_m": 2.5081
+        },
+        "LS + Huber": {
+          "x": 31.3049,
+          "y": -15.1926,
+          "error_m": 2.4655
+        },
+        "LS + Huber + RAIM": {
+          "x": 31.3049,
+          "y": -15.1926,
+          "error_m": 2.4655
+        },
+        "Filtered LS+Huber": {
+          "x": 31.767,
+          "y": -15.9618,
+          "error_m": 3.1646
+        },
+        "Global LS+Huber": {
+          "x": 31.3049,
+          "y": -15.1925,
+          "error_m": 2.4654
+        },
+        "Ensemble": {
+          "x": 31.8532,
+          "y": -15.2204,
+          "error_m": 2.4209
+        }
+      }
+    },
+    "60:f2:62:40:da:5d": {
+      "name": "Laptop-123456",
+      "true_x": 31.7,
+      "true_y": -11.3,
+      "estimates": {
+        "Weighted Centroid": {
+          "x": 29.7722,
+          "y": -12.0048,
+          "error_m": 2.0526
+        },
+        "Top-K Centroid": {
+          "x": 31.479,
+          "y": -13.0556,
+          "error_m": 1.7694
+        },
+        "Triangulation": {
+          "x": 29.3324,
+          "y": -12.4614,
+          "error_m": 2.6371
+        },
+        "GP Regression": {
+          "x": 32.0159,
+          "y": -14.6889,
+          "error_m": 3.4036
+        },
+        "Least Squares": {
+          "x": 34.2586,
+          "y": -17.0345,
+          "error_m": 6.2794
+        },
+        "LS + Huber": {
+          "x": 34.0749,
+          "y": -16.6207,
+          "error_m": 5.8267
+        },
+        "LS + Huber + RAIM": {
+          "x": 33.9091,
+          "y": -16.4836,
+          "error_m": 5.6347
+        },
+        "Filtered LS+Huber": {
+          "x": 33.9824,
+          "y": -17.0657,
+          "error_m": 6.201
+        },
+        "Global LS+Huber": {
+          "x": 34.075,
+          "y": -16.6209,
+          "error_m": 5.8269
+        },
+        "Ensemble": {
+          "x": 32.5444,
+          "y": -15.1151,
+          "error_m": 3.9074
+        }
+      }
+    },
+    "72:60:76:aa:ee:38": {
+      "name": "Pixel_6490",
+      "true_x": 26.2,
+      "true_y": -9.77,
+      "estimates": {}
+    },
+    "ce:36:55:c1:ed:78": {
+      "name": "Pixel_6490",
+      "true_x": 26.2,
+      "true_y": -9.77,
+      "estimates": {}
+    },
+    "72:64:d0:78:58:e5": {
+      "name": "Pixel_6490",
+      "true_x": 26.2,
+      "true_y": -9.77,
+      "estimates": {}
+    },
+    "b0:35:9f:8a:3a:a9": {
+      "name": "unitree-laptop",
+      "true_x": 16.9,
+      "true_y": -9.84,
+      "estimates": {
+        "Weighted Centroid": {
+          "x": 17.8782,
+          "y": -11.2456,
+          "error_m": 1.7125
+        },
+        "Top-K Centroid": {
+          "x": 17.6804,
+          "y": -11.3715,
+          "error_m": 1.7189
+        },
+        "Triangulation": {
+          "x": 20.3363,
+          "y": -11.0426,
+          "error_m": 3.6406
+        },
+        "GP Regression": {
+          "x": 18.3749,
+          "y": -10.3014,
+          "error_m": 1.5454
+        },
+        "Least Squares": {
+          "x": 18.7973,
+          "y": -10.863,
+          "error_m": 2.1555
+        },
+        "LS + Huber": {
+          "x": 18.7973,
+          "y": -10.863,
+          "error_m": 2.1555
+        },
+        "LS + Huber + RAIM": {
+          "x": 18.7973,
+          "y": -10.863,
+          "error_m": 2.1555
+        },
+        "Filtered LS+Huber": {
+          "x": 18.7737,
+          "y": -10.8467,
+          "error_m": 2.127
+        },
+        "Global LS+Huber": {
+          "x": 18.7973,
+          "y": -10.863,
+          "error_m": 2.1555
+        },
+        "Ensemble": {
+          "x": 18.6925,
+          "y": -10.9177,
+          "error_m": 2.0916
+        }
+      }
+    },
+    "80:35:9f:8a:3a:a9": {
+      "name": "unitree-laptop",
+      "true_x": 16.9,
+      "true_y": -9.84,
+      "estimates": {}
+    },
+    "aa:8e:83:15:c4:3d": {
+      "name": "Galaxy_1395",
+      "true_x": 5.66,
+      "true_y": 0.1,
+      "estimates": {
+        "Weighted Centroid": {
+          "x": 6.5797,
+          "y": -3.3606,
+          "error_m": 3.5807
+        },
+        "Top-K Centroid": {
+          "x": 7.1632,
+          "y": -2.9068,
+          "error_m": 3.3616
+        },
+        "Triangulation": {
+          "x": 5.865,
+          "y": -2.3086,
+          "error_m": 2.4173
+        },
+        "GP Regression": {
+          "x": 7.0703,
+          "y": -2.1567,
+          "error_m": 2.6611
+        },
+        "Least Squares": {
+          "x": 5.5212,
+          "y": -2.8968,
+          "error_m": 3.0
+        },
+        "LS + Huber": {
+          "x": 5.7572,
+          "y": -3.194,
+          "error_m": 3.2954
+        },
+        "LS + Huber + RAIM": {
+          "x": 5.7572,
+          "y": -3.194,
+          "error_m": 3.2954
+        },
+        "Filtered LS+Huber": {
+          "x": 6.5115,
+          "y": -3.4092,
+          "error_m": 3.611
+        },
+        "Global LS+Huber": {
+          "x": 5.7572,
+          "y": -3.194,
+          "error_m": 3.2954
+        },
+        "Ensemble": {
+          "x": 6.2203,
+          "y": -2.9578,
+          "error_m": 3.1087
+        }
+      }
+    },
+    "40:c7:3c:8b:c8:79": {
+      "name": "Laptop-181938",
+      "true_x": 1.52,
+      "true_y": 0.01,
+      "estimates": {
+        "Weighted Centroid": {
+          "x": 1.0635,
+          "y": -0.9328,
+          "error_m": 1.0475
+        },
+        "Top-K Centroid": {
+          "x": 1.9977,
+          "y": 0.0714,
+          "error_m": 0.4817
+        },
+        "Triangulation": {
+          "x": 2.472,
+          "y": -4.5152,
+          "error_m": 4.6242
+        },
+        "GP Regression": {
+          "x": 4.3602,
+          "y": 1.0138,
+          "error_m": 3.0123
+        },
+        "Least Squares": {
+          "x": -0.0985,
+          "y": -0.3168,
+          "error_m": 1.6512
+        },
+        "LS + Huber": {
+          "x": -0.4838,
+          "y": -0.3794,
+          "error_m": 2.0413
+        },
+        "LS + Huber + RAIM": {
+          "x": -0.4838,
+          "y": -0.3794,
+          "error_m": 2.0413
+        },
+        "Filtered LS+Huber": {
+          "x": 1.7816,
+          "y": 6.0177,
+          "error_m": 6.0134
+        },
+        "Global LS+Huber": {
+          "x": 2.126,
+          "y": 5.9365,
+          "error_m": 5.9574
+        },
+        "Ensemble": {
+          "x": 1.415,
+          "y": 0.724,
+          "error_m": 0.7217
+        }
+      }
+    },
+    "32:5f:09:cb:26:de": {
+      "name": "Galaxy",
+      "true_x": 26.2,
+      "true_y": -9.77,
+      "estimates": {}
+    },
+    "32:a0:09:cb:26:de": {
+      "name": "Galaxy",
+      "true_x": 26.2,
+      "true_y": -9.77,
+      "estimates": {
+        "Weighted Centroid": {
+          "x": 24.4098,
+          "y": -10.745,
+          "error_m": 2.0385
+        },
+        "Top-K Centroid": {
+          "x": 26.1092,
+          "y": -13.6547,
+          "error_m": 3.8858
+        },
+        "Triangulation": {
+          "x": 24.4313,
+          "y": 4.5477,
+          "error_m": 14.4265
+        },
+        "GP Regression": {
+          "x": 23.7819,
+          "y": -14.6912,
+          "error_m": 5.4832
+        },
+        "Least Squares": {
+          "x": 29.3954,
+          "y": -15.9198,
+          "error_m": 6.9304
+        },
+        "LS + Huber": {
+          "x": 29.472,
+          "y": -15.6137,
+          "error_m": 6.6974
+        },
+        "LS + Huber + RAIM": {
+          "x": 29.472,
+          "y": -15.6137,
+          "error_m": 6.6974
+        },
+        "Filtered LS+Huber": {
+          "x": 28.2254,
+          "y": -18.468,
+          "error_m": 8.9307
+        },
+        "Global LS+Huber": {
+          "x": 29.8902,
+          "y": -17.037,
+          "error_m": 8.1503
+        },
+        "Ensemble": {
+          "x": 27.243,
+          "y": -15.2179,
+          "error_m": 5.5468
+        }
+      }
+    }
+  },
+  "all_ap_estimates": {
+    "32:13:8b:5e:8d:0c": {
+      "Weighted Centroid": {
+        "x": 6.7232,
+        "y": -5.1554
+      },
+      "Top-K Centroid": {
+        "x": 6.0901,
+        "y": -5.5564
+      },
+      "Triangulation": {
+        "x": 7.2706,
+        "y": -4.4936
+      },
+      "Least Squares": {
+        "x": 6.1388,
+        "y": -4.271
+      },
+      "LS + Huber": {
+        "x": 5.6168,
+        "y": -4.165
+      },
+      "LS + Huber + RAIM": {
+        "x": 5.6168,
+        "y": -4.165
+      }
+    },
+    "2c:58:b9:08:f0:a3": {
+      "Weighted Centroid": {
+        "x": 6.0321,
+        "y": -5.8592
+      },
+      "Top-K Centroid": {
+        "x": 4.6891,
+        "y": -5.4902
+      },
+      "Triangulation": {
+        "x": 6.4074,
+        "y": -11.5639
+      },
+      "Least Squares": {
+        "x": 4.1429,
+        "y": -14.8537
+      },
+      "LS + Huber": {
+        "x": 4.2877,
+        "y": -14.5754
+      },
+      "LS + Huber + RAIM": {
+        "x": 4.2877,
+        "y": -14.5754
+      }
+    },
+    "70:4c:a5:64:be:10": {
+      "Weighted Centroid": {
+        "x": 7.2229,
+        "y": -5.248
+      },
+      "Top-K Centroid": {
+        "x": 10.1096,
+        "y": -6.0219
+      },
+      "Triangulation": {
+        "x": 8.0983,
+        "y": -4.901
+      },
+      "Least Squares": {
+        "x": 0.3893,
+        "y": -15.5435
+      },
+      "LS + Huber": {
+        "x": -0.0773,
+        "y": -14.7073
+      },
+      "LS + Huber + RAIM": {
+        "x": -0.0773,
+        "y": -14.7073
+      }
+    },
+    "4c:77:6d:dd:ae:4a": {
+      "Weighted Centroid": {
+        "x": 2.0832,
+        "y": 0.803
+      },
+      "Top-K Centroid": {
+        "x": 1.9574,
+        "y": 1.318
+      },
+      "Triangulation": {
+        "x": 1.7888,
+        "y": -0.4242
+      },
+      "Least Squares": {
+        "x": 1.4114,
+        "y": 7.7712
+      },
+      "LS + Huber": {
+        "x": 1.1692,
+        "y": 7.8675
+      },
+      "LS + Huber + RAIM": {
+        "x": 1.1692,
+        "y": 7.8675
+      }
+    },
+    "4c:77:6d:dd:ae:42": {
+      "Weighted Centroid": {
+        "x": 2.6319,
+        "y": 0.6667
+      },
+      "Top-K Centroid": {
+        "x": 2.8683,
+        "y": 1.0874
+      },
+      "Triangulation": {
+        "x": 2.2311,
+        "y": -0.5579
+      },
+      "Least Squares": {
+        "x": 2.2837,
+        "y": 7.8762
+      },
+      "LS + Huber": {
+        "x": 2.0678,
+        "y": 8.1842
+      },
+      "LS + Huber + RAIM": {
+        "x": 2.0678,
+        "y": 8.1842
+      }
+    },
+    "4c:77:6d:dd:ae:41": {
+      "Weighted Centroid": {
+        "x": 1.8771,
+        "y": 0.9366
+      },
+      "Top-K Centroid": {
+        "x": 2.1943,
+        "y": 1.2804
+      },
+      "Triangulation": {
+        "x": 1.5041,
+        "y": -0.4731
+      },
+      "Least Squares": {
+        "x": 2.0937,
+        "y": 7.2922
+      },
+      "LS + Huber": {
+        "x": 2.0957,
+        "y": 7.2932
+      },
+      "LS + Huber + RAIM": {
+        "x": 2.0957,
+        "y": 7.2932
+      }
+    },
+    "aa:8e:83:15:c4:3d": {
+      "Weighted Centroid": {
+        "x": 6.5797,
+        "y": -3.3606
+      },
+      "Top-K Centroid": {
+        "x": 7.1632,
+        "y": -2.9068
+      },
+      "Triangulation": {
+        "x": 5.865,
+        "y": -2.3086
+      },
+      "GP Regression": {
+        "x": 7.0703,
+        "y": -2.1567
+      },
+      "Least Squares": {
+        "x": 5.5212,
+        "y": -2.8968
+      },
+      "LS + Huber": {
+        "x": 5.7572,
+        "y": -3.194
+      },
+      "LS + Huber + RAIM": {
+        "x": 5.7572,
+        "y": -3.194
+      },
+      "Filtered LS+Huber": {
+        "x": 6.5115,
+        "y": -3.4092
+      },
+      "Global LS+Huber": {
+        "x": 5.7572,
+        "y": -3.194
+      },
+      "Ensemble": {
+        "x": 6.2203,
+        "y": -2.9578
+      },
+      "Heatmap Peak": {
+        "x": 7.4,
+        "y": 4.7
+      }
+    },
+    "4c:bc:98:14:69:df": {
+      "Weighted Centroid": {
+        "x": 3.8707,
+        "y": -4.2508
+      },
+      "Top-K Centroid": {
+        "x": 2.7076,
+        "y": -4.7899
+      },
+      "Triangulation": {
+        "x": -10.9685,
+        "y": 10.8499
+      },
+      "Least Squares": {
+        "x": 2.5661,
+        "y": -3.1056
+      },
+      "LS + Huber": {
+        "x": 2.8492,
+        "y": -3.0759
+      },
+      "LS + Huber + RAIM": {
+        "x": 2.8492,
+        "y": -3.0759
+      }
+    },
+    "4c:77:6d:dd:ae:40": {
+      "Weighted Centroid": {
+        "x": 4.458,
+        "y": -0.1532
+      },
+      "Top-K Centroid": {
+        "x": 3.6869,
+        "y": 0.7191
+      },
+      "Triangulation": {
+        "x": 3.5353,
+        "y": -1.1553
+      },
+      "Least Squares": {
+        "x": 2.5827,
+        "y": 4.8347
+      },
+      "LS + Huber": {
+        "x": 2.0112,
+        "y": 4.5211
+      },
+      "LS + Huber + RAIM": {
+        "x": 2.0112,
+        "y": 4.5211
+      }
+    },
+    "40:c7:3c:8b:c8:79": {
+      "Weighted Centroid": {
+        "x": 1.0635,
+        "y": -0.9328
+      },
+      "Top-K Centroid": {
+        "x": 1.9977,
+        "y": 0.0714
+      },
+      "Triangulation": {
+        "x": 2.472,
+        "y": -4.5152
+      },
+      "GP Regression": {
+        "x": 4.3602,
+        "y": 1.0138
+      },
+      "Least Squares": {
+        "x": -0.0985,
+        "y": -0.3168
+      },
+      "LS + Huber": {
+        "x": -0.4838,
+        "y": -0.3794
+      },
+      "LS + Huber + RAIM": {
+        "x": -0.4838,
+        "y": -0.3794
+      },
+      "Filtered LS+Huber": {
+        "x": 1.7816,
+        "y": 6.0177
+      },
+      "Global LS+Huber": {
+        "x": 2.126,
+        "y": 5.9365
+      },
+      "Ensemble": {
+        "x": 1.415,
+        "y": 0.724
+      },
+      "Heatmap Peak": {
+        "x": 3.6,
+        "y": 4.7
+      }
+    },
+    "14:ae:db:be:c2:f2": {
+      "Weighted Centroid": {
+        "x": 2.2276,
+        "y": -0.416
+      },
+      "Top-K Centroid": {
+        "x": 2.8383,
+        "y": 0.8509
+      },
+      "Triangulation": {
+        "x": 14.2799,
+        "y": 25.8634
+      },
+      "Least Squares": {
+        "x": 4.0819,
+        "y": 5.4913
+      },
+      "LS + Huber": {
+        "x": 4.0819,
+        "y": 5.4912
+      },
+      "LS + Huber + RAIM": {
+        "x": 4.0819,
+        "y": 5.4912
+      }
+    },
+    "70:4c:a5:60:8a:99": {
+      "Weighted Centroid": {
+        "x": 0.3478,
+        "y": 0.5711
+      },
+      "Top-K Centroid": {
+        "x": -0.2194,
+        "y": 1.642
+      },
+      "Triangulation": {
+        "x": -5.0085,
+        "y": 33.1421
+      },
+      "Least Squares": {
+        "x": 1.4689,
+        "y": 14.7949
+      },
+      "LS + Huber": {
+        "x": 1.7182,
+        "y": 15.1038
+      },
+      "LS + Huber + RAIM": {
+        "x": 1.7182,
+        "y": 15.1038
+      }
+    },
+    "70:4c:a5:60:8a:9a": {
+      "Weighted Centroid": {
+        "x": 1.551,
+        "y": -0.7309
+      },
+      "Top-K Centroid": {
+        "x": 1.4308,
+        "y": 0.5461
+      },
+      "Triangulation": {
+        "x": 32.1021,
+        "y": 6.6792
+      },
+      "Least Squares": {
+        "x": 0.8299,
+        "y": 12.1317
+      },
+      "LS + Huber": {
+        "x": 0.266,
+        "y": 0.9372
+      },
+      "LS + Huber + RAIM": {
+        "x": 0.266,
+        "y": 0.9372
+      }
+    },
+    "70:4c:a5:60:8a:9b": {
+      "Weighted Centroid": {
+        "x": 2.5318,
+        "y": -1.916
+      },
+      "Top-K Centroid": {
+        "x": 2.6808,
+        "y": -2.0692
+      },
+      "Triangulation": {
+        "x": -0.4108,
+        "y": -36.6472
+      },
+      "Least Squares": {
+        "x": -0.5418,
+        "y": 0.8083
+      },
+      "LS + Huber": {
+        "x": -6.8063,
+        "y": 20.0
+      },
+      "LS + Huber + RAIM": {
+        "x": -6.8063,
+        "y": 20.0
+      }
+    },
+    "ca:c9:a3:8a:0d:e6": {
+      "Weighted Centroid": {
+        "x": -0.6859,
+        "y": -3.9977
+      },
+      "Top-K Centroid": {
+        "x": -1.2643,
+        "y": -3.7141
+      },
+      "Triangulation": {
+        "x": -4.4386,
+        "y": 47.7875
+      },
+      "Least Squares": {
+        "x": 3.9757,
+        "y": 9.5034
+      },
+      "LS + Huber": {
+        "x": 3.9757,
+        "y": 9.5034
+      },
+      "LS + Huber + RAIM": {
+        "x": 3.9757,
+        "y": 9.5034
+      }
+    },
+    "70:4c:a5:60:88:a1": {
+      "Weighted Centroid": {
+        "x": 8.9242,
+        "y": -5.4826
+      },
+      "Top-K Centroid": {
+        "x": 8.4562,
+        "y": -5.3966
+      },
+      "Triangulation": {
+        "x": 11.3943,
+        "y": 7.4257
+      },
+      "Least Squares": {
+        "x": 6.6778,
+        "y": -2.2645
+      },
+      "LS + Huber": {
+        "x": 5.5262,
+        "y": -3.8565
+      },
+      "LS + Huber + RAIM": {
+        "x": 5.5262,
+        "y": -3.8565
+      }
+    },
+    "8c:fd:de:15:26:94": {
+      "Weighted Centroid": {
+        "x": 2.2017,
+        "y": -4.611
+      },
+      "Top-K Centroid": {
+        "x": 3.5398,
+        "y": -5.2987
+      },
+      "Triangulation": {
+        "x": 6.6611,
+        "y": -39.687
+      },
+      "Least Squares": {
+        "x": 1.1005,
+        "y": -19.1975
+      },
+      "LS + Huber": {
+        "x": 1.1005,
+        "y": -19.1971
+      },
+      "LS + Huber + RAIM": {
+        "x": 1.1005,
+        "y": -19.1971
+      }
+    },
+    "70:4c:a5:60:89:d9": {
+      "Weighted Centroid": {
+        "x": 1.2034,
+        "y": -4.8404
+      },
+      "Top-K Centroid": {
+        "x": 0.1454,
+        "y": -4.8632
+      },
+      "Triangulation": {
+        "x": -1.6942,
+        "y": -21.501
+      },
+      "Least Squares": {
+        "x": -5.8601,
+        "y": -5.0125
+      },
+      "LS + Huber": {
+        "x": -6.4103,
+        "y": -5.0918
+      },
+      "LS + Huber + RAIM": {
+        "x": -6.4103,
+        "y": -5.0918
+      }
+    },
+    "70:4c:a5:60:89:d8": {
+      "Weighted Centroid": {
+        "x": 0.1871,
+        "y": -1.5314
+      },
+      "Top-K Centroid": {
+        "x": -2.5959,
+        "y": 0.1559
+      },
+      "Triangulation": {
+        "x": -15.0475,
+        "y": -24.8024
+      },
+      "Least Squares": {
+        "x": -4.6945,
+        "y": 0.999
+      },
+      "LS + Huber": {
+        "x": -4.6244,
+        "y": 0.9334
+      },
+      "LS + Huber + RAIM": {
+        "x": -9.7905,
+        "y": 10.1122
+      }
+    },
+    "70:4c:a5:60:89:da": {
+      "Weighted Centroid": {
+        "x": 4.6795,
+        "y": -4.8404
+      },
+      "Top-K Centroid": {
+        "x": 7.3134,
+        "y": -5.8749
+      },
+      "Triangulation": {
+        "x": 5.9426,
+        "y": -21.9096
+      },
+      "Least Squares": {
+        "x": -10.0176,
+        "y": -3.8355
+      },
+      "LS + Huber": {
+        "x": -9.2191,
+        "y": -2.8734
+      },
+      "LS + Huber + RAIM": {
+        "x": -8.5235,
+        "y": -2.4993
+      }
+    },
+    "6a:19:8d:8e:82:b0": {
+      "Weighted Centroid": {
+        "x": 0.6391,
+        "y": 1.2862
+      },
+      "Top-K Centroid": {
+        "x": 2.5974,
+        "y": 1.1242
+      },
+      "Triangulation": {
+        "x": 26.5709,
+        "y": -3.9731
+      },
+      "Least Squares": {
+        "x": 5.16,
+        "y": -1.9036
+      },
+      "LS + Huber": {
+        "x": 5.16,
+        "y": -1.9036
+      },
+      "LS + Huber + RAIM": {
+        "x": 5.16,
+        "y": -1.9036
+      }
+    },
+    "70:4c:a5:60:6a:8a": {
+      "Weighted Centroid": {
+        "x": 3.979,
+        "y": -5.1853
+      },
+      "Top-K Centroid": {
+        "x": 4.6187,
+        "y": -5.4597
+      },
+      "Triangulation": {
+        "x": 20.2536,
+        "y": 31.083
+      },
+      "Least Squares": {
+        "x": 18.6599,
+        "y": -7.5798
+      },
+      "LS + Huber": {
+        "x": 15.5588,
+        "y": -7.06
+      },
+      "LS + Huber + RAIM": {
+        "x": 15.5588,
+        "y": -7.06
+      }
+    },
+    "70:4c:a5:60:89:db": {
+      "Weighted Centroid": {
+        "x": 1.4705,
+        "y": -3.6346
+      },
+      "Top-K Centroid": {
+        "x": 2.2533,
+        "y": -4.1866
+      },
+      "Triangulation": {
+        "x": 10.8682,
+        "y": 21.0599
+      },
+      "Least Squares": {
+        "x": -13.7484,
+        "y": -6.584
+      },
+      "LS + Huber": {
+        "x": -11.2741,
+        "y": -3.1743
+      },
+      "LS + Huber + RAIM": {
+        "x": -11.2741,
+        "y": -3.1743
+      }
+    },
+    "70:4c:a5:64:be:15": {
+      "Weighted Centroid": {
+        "x": 2.7394,
+        "y": -4.9414
+      },
+      "Top-K Centroid": {
+        "x": 0.4916,
+        "y": -4.9646
+      },
+      "Triangulation": {
+        "x": 1.2665,
+        "y": -2.0266
+      },
+      "Least Squares": {
+        "x": -0.8168,
+        "y": -10.9046
+      },
+      "LS + Huber": {
+        "x": -0.8539,
+        "y": -11.5474
+      },
+      "LS + Huber + RAIM": {
+        "x": 1.527,
+        "y": -3.904
+      }
+    },
+    "70:4c:a5:60:89:19": {
+      "Weighted Centroid": {
+        "x": 7.6429,
+        "y": -2.7473
+      },
+      "Top-K Centroid": {
+        "x": 7.5599,
+        "y": -2.2408
+      },
+      "Triangulation": {
+        "x": 26.7897,
+        "y": -12.3024
+      },
+      "Least Squares": {
+        "x": 8.6796,
+        "y": -3.7545
+      },
+      "LS + Huber": {
+        "x": 12.0744,
+        "y": -15.8287
+      },
+      "LS + Huber + RAIM": {
+        "x": 12.0744,
+        "y": -15.8287
+      }
+    },
+    "70:4c:a5:60:89:1b": {
+      "Weighted Centroid": {
+        "x": 8.8789,
+        "y": -2.501
+      },
+      "Top-K Centroid": {
+        "x": 6.9941,
+        "y": -3.147
+      },
+      "Triangulation": {
+        "x": 19.1811,
+        "y": -28.0115
+      },
+      "Least Squares": {
+        "x": 9.687,
+        "y": -3.8146
+      },
+      "LS + Huber": {
+        "x": 9.6869,
+        "y": -3.8146
+      },
+      "LS + Huber + RAIM": {
+        "x": 9.6869,
+        "y": -3.8146
+      }
+    },
+    "4c:77:6d:dd:ae:43": {
+      "Weighted Centroid": {
+        "x": 0.2557,
+        "y": 1.3839
+      },
+      "Top-K Centroid": {
+        "x": -1.437,
+        "y": 1.9259
+      },
+      "Triangulation": {
+        "x": -0.2234,
+        "y": 0.5435
+      },
+      "Least Squares": {
+        "x": 0.8457,
+        "y": 8.237
+      },
+      "LS + Huber": {
+        "x": 0.9841,
+        "y": 8.0305
+      },
+      "LS + Huber + RAIM": {
+        "x": 0.9841,
+        "y": 8.0305
+      }
+    },
+    "48:ee:0c:3e:af:e4": {
+      "Weighted Centroid": {
+        "x": 16.4876,
+        "y": -3.5299
+      },
+      "Top-K Centroid": {
+        "x": 15.9866,
+        "y": -2.8325
+      },
+      "Triangulation": {
+        "x": 5.8569,
+        "y": 0.4656
+      },
+      "Least Squares": {
+        "x": 17.5139,
+        "y": -3.4142
+      },
+      "LS + Huber": {
+        "x": 17.3632,
+        "y": -4.2381
+      },
+      "LS + Huber + RAIM": {
+        "x": 17.3632,
+        "y": -4.2381
+      }
+    },
+    "70:4c:a5:60:88:a3": {
+      "Weighted Centroid": {
+        "x": 11.8965,
+        "y": -6.056
+      },
+      "Top-K Centroid": {
+        "x": 14.0284,
+        "y": -5.4675
+      },
+      "Triangulation": {
+        "x": 14.2153,
+        "y": -26.5919
+      },
+      "Least Squares": {
+        "x": 17.1134,
+        "y": -1.872
+      },
+      "LS + Huber": {
+        "x": 20.7193,
+        "y": 20.0
+      },
+      "LS + Huber + RAIM": {
+        "x": 20.7193,
+        "y": 20.0
+      }
+    },
+    "60:f2:62:40:da:5d": {
+      "Weighted Centroid": {
+        "x": 29.7722,
+        "y": -12.0048
+      },
+      "Top-K Centroid": {
+        "x": 31.479,
+        "y": -13.0556
+      },
+      "Triangulation": {
+        "x": 29.3324,
+        "y": -12.4614
+      },
+      "GP Regression": {
+        "x": 32.0159,
+        "y": -14.6889
+      },
+      "Least Squares": {
+        "x": 34.2586,
+        "y": -17.0345
+      },
+      "LS + Huber": {
+        "x": 34.0749,
+        "y": -16.6207
+      },
+      "LS + Huber + RAIM": {
+        "x": 33.9091,
+        "y": -16.4836
+      },
+      "Filtered LS+Huber": {
+        "x": 33.9824,
+        "y": -17.0657
+      },
+      "Global LS+Huber": {
+        "x": 34.075,
+        "y": -16.6209
+      },
+      "Ensemble": {
+        "x": 32.5444,
+        "y": -15.1151
+      },
+      "Heatmap Peak": {
+        "x": 32.3,
+        "y": -12.2
+      }
+    },
+    "14:91:82:71:b2:01": {
+      "Weighted Centroid": {
+        "x": 3.8606,
+        "y": -4.9574
+      },
+      "Top-K Centroid": {
+        "x": 4.1306,
+        "y": -5.017
+      },
+      "Triangulation": {
+        "x": 24.1997,
+        "y": -31.6707
+      },
+      "Least Squares": {
+        "x": 3.3094,
+        "y": -1.111
+      },
+      "LS + Huber": {
+        "x": 3.3094,
+        "y": -1.111
+      },
+      "LS + Huber + RAIM": {
+        "x": 3.3094,
+        "y": -1.111
+      }
+    },
+    "70:4c:a5:60:88:a0": {
+      "Weighted Centroid": {
+        "x": 11.4751,
+        "y": -6.2339
+      },
+      "Top-K Centroid": {
+        "x": 8.281,
+        "y": -5.8207
+      },
+      "Triangulation": {
+        "x": 8.9481,
+        "y": -21.0191
+      },
+      "Least Squares": {
+        "x": 6.6823,
+        "y": -5.7075
+      },
+      "LS + Huber": {
+        "x": 6.57,
+        "y": -5.7656
+      },
+      "LS + Huber + RAIM": {
+        "x": 6.57,
+        "y": -5.7656
+      }
+    },
+    "70:4c:a5:60:88:a2": {
+      "Weighted Centroid": {
+        "x": 9.9386,
+        "y": -6.0756
+      },
+      "Top-K Centroid": {
+        "x": 7.0122,
+        "y": -5.7174
+      },
+      "Triangulation": {
+        "x": 0.4727,
+        "y": -18.0435
+      },
+      "Least Squares": {
+        "x": 5.2611,
+        "y": -5.7196
+      },
+      "LS + Huber": {
+        "x": 6.0271,
+        "y": -6.6204
+      },
+      "LS + Huber + RAIM": {
+        "x": 6.0271,
+        "y": -6.6204
+      }
+    },
+    "70:4c:a5:60:8c:4a": {
+      "Weighted Centroid": {
+        "x": 14.1445,
+        "y": -10.4332
+      },
+      "Top-K Centroid": {
+        "x": 16.63,
+        "y": -12.9159
+      },
+      "Triangulation": {
+        "x": 31.1362,
+        "y": -38.2628
+      },
+      "Least Squares": {
+        "x": 12.7913,
+        "y": -36.8152
+      },
+      "LS + Huber": {
+        "x": 12.789,
+        "y": -36.8123
+      },
+      "LS + Huber + RAIM": {
+        "x": 12.789,
+        "y": -36.8123
+      }
+    },
+    "d8:0d:17:7f:4d:4e": {
+      "Weighted Centroid": {
+        "x": 5.7696,
+        "y": -5.5167
+      },
+      "Top-K Centroid": {
+        "x": 3.8267,
+        "y": -5.4295
+      },
+      "Triangulation": {
+        "x": 9.6896,
+        "y": 42.053
+      },
+      "Least Squares": {
+        "x": -13.1133,
+        "y": -50.0
+      },
+      "LS + Huber": {
+        "x": -13.1119,
+        "y": -50.0
+      },
+      "LS + Huber + RAIM": {
+        "x": -13.1119,
+        "y": -50.0
+      }
+    },
+    "6a:84:4f:ff:e4:0d": {
+      "Weighted Centroid": {
+        "x": 30.4732,
+        "y": -12.4844
+      },
+      "Top-K Centroid": {
+        "x": 31.6975,
+        "y": -13.1573
+      },
+      "Triangulation": {
+        "x": 32.7505,
+        "y": -17.3058
+      },
+      "GP Regression": {
+        "x": 34.461,
+        "y": -17.205
+      },
+      "Least Squares": {
+        "x": 31.6145,
+        "y": -15.2918
+      },
+      "LS + Huber": {
+        "x": 31.3049,
+        "y": -15.1926
+      },
+      "LS + Huber + RAIM": {
+        "x": 31.3049,
+        "y": -15.1926
+      },
+      "Filtered LS+Huber": {
+        "x": 31.767,
+        "y": -15.9618
+      },
+      "Global LS+Huber": {
+        "x": 31.3049,
+        "y": -15.1925
+      },
+      "Ensemble": {
+        "x": 31.8532,
+        "y": -15.2204
+      },
+      "Heatmap Peak": {
+        "x": 32.3,
+        "y": -12.2
+      }
+    },
+    "70:4c:a5:60:8c:49": {
+      "Weighted Centroid": {
+        "x": 10.6405,
+        "y": -7.8169
+      },
+      "Top-K Centroid": {
+        "x": 10.4286,
+        "y": -7.9101
+      },
+      "Triangulation": {
+        "x": -9.2197,
+        "y": -26.4951
+      },
+      "Least Squares": {
+        "x": 7.206,
+        "y": -17.2837
+      },
+      "LS + Huber": {
+        "x": 7.3054,
+        "y": -16.9623
+      },
+      "LS + Huber + RAIM": {
+        "x": 7.3054,
+        "y": -16.9623
+      }
+    },
+    "70:4c:a5:60:8c:48": {
+      "Weighted Centroid": {
+        "x": 9.1675,
+        "y": -8.5237
+      },
+      "Top-K Centroid": {
+        "x": 9.1675,
+        "y": -8.5237
+      },
+      "Triangulation": {
+        "x": -1.2626,
+        "y": -29.9772
+      },
+      "Least Squares": {
+        "x": -11.9013,
+        "y": -50.0
+      },
+      "LS + Huber": {
+        "x": -11.9013,
+        "y": -50.0
+      },
+      "LS + Huber + RAIM": {
+        "x": -11.9013,
+        "y": -50.0
+      }
+    },
+    "32:a0:09:cb:26:de": {
+      "Weighted Centroid": {
+        "x": 24.4098,
+        "y": -10.745
+      },
+      "Top-K Centroid": {
+        "x": 26.1092,
+        "y": -13.6547
+      },
+      "Triangulation": {
+        "x": 24.4313,
+        "y": 4.5477
+      },
+      "GP Regression": {
+        "x": 23.7819,
+        "y": -14.6912
+      },
+      "Least Squares": {
+        "x": 29.3954,
+        "y": -15.9198
+      },
+      "LS + Huber": {
+        "x": 29.472,
+        "y": -15.6137
+      },
+      "LS + Huber + RAIM": {
+        "x": 29.472,
+        "y": -15.6137
+      },
+      "Filtered LS+Huber": {
+        "x": 28.2254,
+        "y": -18.468
+      },
+      "Global LS+Huber": {
+        "x": 29.8902,
+        "y": -17.037
+      },
+      "Ensemble": {
+        "x": 27.243,
+        "y": -15.2179
+      },
+      "Heatmap Peak": {
+        "x": 20.3,
+        "y": -14.3
+      }
+    },
+    "e4:6f:13:71:c7:2a": {
+      "Weighted Centroid": {
+        "x": 22.2917,
+        "y": -1.4503
+      },
+      "Top-K Centroid": {
+        "x": 21.6826,
+        "y": -1.2956
+      },
+      "Triangulation": {
+        "x": 20.7721,
+        "y": -15.9834
+      },
+      "Least Squares": {
+        "x": 25.241,
+        "y": 12.7803
+      },
+      "LS + Huber": {
+        "x": 26.1095,
+        "y": 12.8243
+      },
+      "LS + Huber + RAIM": {
+        "x": 26.1095,
+        "y": 12.8243
+      }
+    },
+    "04:01:a1:90:f9:b8": {
+      "Weighted Centroid": {
+        "x": 0.5004,
+        "y": -4.7337
+      },
+      "Top-K Centroid": {
+        "x": 0.1572,
+        "y": -4.8826
+      },
+      "Triangulation": {
+        "x": 1.1968,
+        "y": 7.2473
+      },
+      "Least Squares": {
+        "x": -1.7472,
+        "y": -14.6538
+      },
+      "LS + Huber": {
+        "x": -1.261,
+        "y": -15.14
+      },
+      "LS + Huber + RAIM": {
+        "x": -1.261,
+        "y": -15.14
+      }
+    },
+    "98:de:d0:d0:b0:f0": {
+      "Weighted Centroid": {
+        "x": 27.9597,
+        "y": -6.7141
+      },
+      "Top-K Centroid": {
+        "x": 30.3932,
+        "y": -7.5345
+      },
+      "Triangulation": {
+        "x": 17.7313,
+        "y": -7.811
+      },
+      "Least Squares": {
+        "x": 44.8156,
+        "y": -3.5452
+      },
+      "LS + Huber": {
+        "x": 29.23,
+        "y": -6.0383
+      },
+      "LS + Huber + RAIM": {
+        "x": 29.23,
+        "y": -6.0383
+      }
+    },
+    "70:4c:a5:60:8c:4b": {
+      "Weighted Centroid": {
+        "x": 5.924,
+        "y": -6.4358
+      },
+      "Top-K Centroid": {
+        "x": 2.7456,
+        "y": -5.3778
+      },
+      "Triangulation": {
+        "x": -34.4418,
+        "y": 8.7535
+      },
+      "Least Squares": {
+        "x": 1.3544,
+        "y": -6.9153
+      },
+      "LS + Huber": {
+        "x": -20.3734,
+        "y": -6.1553
+      },
+      "LS + Huber + RAIM": {
+        "x": -20.3734,
+        "y": -6.1553
+      }
+    },
+    "28:ee:52:33:6f:70": {
+      "Weighted Centroid": {
+        "x": 17.7476,
+        "y": -10.5857
+      },
+      "Top-K Centroid": {
+        "x": 17.3081,
+        "y": -10.6959
+      },
+      "Triangulation": {
+        "x": 20.5433,
+        "y": -10.7174
+      },
+      "Least Squares": {
+        "x": 18.582,
+        "y": -11.1248
+      },
+      "LS + Huber": {
+        "x": 13.8379,
+        "y": -18.532
+      },
+      "LS + Huber + RAIM": {
+        "x": 13.8379,
+        "y": -18.532
+      }
+    },
+    "70:4c:a5:60:89:1a": {
+      "Weighted Centroid": {
+        "x": 11.6297,
+        "y": -1.6996
+      },
+      "Top-K Centroid": {
+        "x": 8.9976,
+        "y": -1.4674
+      },
+      "Triangulation": {
+        "x": -0.6527,
+        "y": -34.9667
+      },
+      "Least Squares": {
+        "x": 9.6211,
+        "y": 20.0
+      },
+      "LS + Huber": {
+        "x": 10.3523,
+        "y": 20.0
+      },
+      "LS + Huber + RAIM": {
+        "x": 10.3523,
+        "y": 20.0
+      }
+    },
+    "70:4c:a5:60:6a:88": {
+      "Weighted Centroid": {
+        "x": 3.0619,
+        "y": -5.3019
+      },
+      "Top-K Centroid": {
+        "x": 4.0434,
+        "y": -5.4349
+      },
+      "Triangulation": {
+        "x": 15.2739,
+        "y": -55.8543
+      },
+      "Least Squares": {
+        "x": 27.1939,
+        "y": -8.2757
+      },
+      "LS + Huber": {
+        "x": 27.1934,
+        "y": -8.2827
+      },
+      "LS + Huber + RAIM": {
+        "x": 27.1934,
+        "y": -8.2827
+      }
+    },
+    "70:4c:a5:60:6a:8b": {
+      "Weighted Centroid": {
+        "x": 7.8356,
+        "y": -6.104
+      },
+      "Top-K Centroid": {
+        "x": 9.6431,
+        "y": -6.3817
+      },
+      "Triangulation": {
+        "x": 44.8689,
+        "y": 0.397
+      },
+      "Least Squares": {
+        "x": 12.2128,
+        "y": -1.4331
+      },
+      "LS + Huber": {
+        "x": 11.0005,
+        "y": -12.098
+      },
+      "LS + Huber + RAIM": {
+        "x": 11.0005,
+        "y": -12.098
+      }
+    },
+    "a2:9f:10:93:53:a3": {
+      "Weighted Centroid": {
+        "x": 29.8684,
+        "y": -13.3989
+      },
+      "Top-K Centroid": {
+        "x": 31.6854,
+        "y": -13.238
+      },
+      "Triangulation": {
+        "x": 29.2281,
+        "y": -13.714
+      },
+      "Least Squares": {
+        "x": 30.4775,
+        "y": -17.6113
+      },
+      "LS + Huber": {
+        "x": 30.3864,
+        "y": -15.9753
+      },
+      "LS + Huber + RAIM": {
+        "x": 30.3864,
+        "y": -15.9753
+      }
+    },
+    "70:4c:a5:60:8a:98": {
+      "Weighted Centroid": {
+        "x": -0.4211,
+        "y": 1.6594
+      },
+      "Top-K Centroid": {
+        "x": -1.7355,
+        "y": 1.998
+      },
+      "Triangulation": {
+        "x": -31.6158,
+        "y": 13.9528
+      },
+      "Least Squares": {
+        "x": 4.5078,
+        "y": 12.6737
+      },
+      "LS + Huber": {
+        "x": 4.1269,
+        "y": 13.1142
+      },
+      "LS + Huber + RAIM": {
+        "x": 4.1269,
+        "y": 13.1142
+      }
+    },
+    "10:62:eb:75:5f:96": {
+      "Weighted Centroid": {
+        "x": 23.012,
+        "y": -12.8362
+      },
+      "Top-K Centroid": {
+        "x": 23.0829,
+        "y": -14.1665
+      },
+      "Triangulation": {
+        "x": 23.6019,
+        "y": -8.4799
+      },
+      "Least Squares": {
+        "x": 21.8776,
+        "y": -25.2494
+      },
+      "LS + Huber": {
+        "x": 22.7545,
+        "y": -23.9088
+      },
+      "LS + Huber + RAIM": {
+        "x": 23.2191,
+        "y": -23.042
+      }
+    },
+    "70:4c:a5:60:6a:89": {
+      "Weighted Centroid": {
+        "x": 2.0656,
+        "y": -5.0796
+      },
+      "Top-K Centroid": {
+        "x": -0.6537,
+        "y": -4.6219
+      },
+      "Triangulation": {
+        "x": -16.2176,
+        "y": 42.3146
+      }
+    },
+    "fc:ec:da:f1:38:f0": {
+      "Weighted Centroid": {
+        "x": 12.3841,
+        "y": -6.7983
+      },
+      "Top-K Centroid": {
+        "x": 11.4952,
+        "y": -6.6655
+      },
+      "Triangulation": {
+        "x": -23.4648,
+        "y": -1.2794
+      }
+    },
+    "70:4c:a5:60:82:8a": {
+      "Weighted Centroid": {
+        "x": 19.2724,
+        "y": 0.3594
+      },
+      "Top-K Centroid": {
+        "x": 18.09,
+        "y": 1.1681
+      },
+      "Triangulation": {
+        "x": 14.2069,
+        "y": -7.2259
+      },
+      "Least Squares": {
+        "x": 21.9012,
+        "y": 10.3834
+      },
+      "LS + Huber": {
+        "x": 21.7925,
+        "y": 10.551
+      },
+      "LS + Huber + RAIM": {
+        "x": 21.7925,
+        "y": 10.551
+      }
+    },
+    "70:4c:a5:60:82:8b": {
+      "Weighted Centroid": {
+        "x": 20.8829,
+        "y": 0.197
+      },
+      "Top-K Centroid": {
+        "x": 19.251,
+        "y": 0.7658
+      },
+      "Triangulation": {
+        "x": 15.7398,
+        "y": -5.8366
+      },
+      "Least Squares": {
+        "x": 23.3502,
+        "y": 8.401
+      },
+      "LS + Huber": {
+        "x": 23.2803,
+        "y": 8.5749
+      },
+      "LS + Huber + RAIM": {
+        "x": 23.2803,
+        "y": 8.5749
+      }
+    },
+    "4c:77:6d:dd:66:40": {
+      "Weighted Centroid": {
+        "x": 19.7846,
+        "y": -12.2537
+      },
+      "Top-K Centroid": {
+        "x": 17.7643,
+        "y": -12.8908
+      },
+      "Triangulation": {
+        "x": 21.6325,
+        "y": -8.1261
+      },
+      "Least Squares": {
+        "x": 21.2836,
+        "y": -12.2238
+      },
+      "LS + Huber": {
+        "x": 21.2835,
+        "y": -12.2244
+      },
+      "LS + Huber + RAIM": {
+        "x": 21.2835,
+        "y": -12.2244
+      }
+    },
+    "4c:77:6d:dd:66:4a": {
+      "Weighted Centroid": {
+        "x": 20.5755,
+        "y": -12.8526
+      },
+      "Top-K Centroid": {
+        "x": 20.8228,
+        "y": -13.7636
+      },
+      "Triangulation": {
+        "x": 23.2183,
+        "y": -10.5931
+      },
+      "Least Squares": {
+        "x": 20.4527,
+        "y": -12.9135
+      },
+      "LS + Huber": {
+        "x": 20.536,
+        "y": -12.6895
+      },
+      "LS + Huber + RAIM": {
+        "x": 20.536,
+        "y": -12.6895
+      }
+    },
+    "70:4c:a5:60:82:89": {
+      "Weighted Centroid": {
+        "x": 22.9062,
+        "y": -0.4509
+      },
+      "Top-K Centroid": {
+        "x": 21.8165,
+        "y": 0.1365
+      },
+      "Triangulation": {
+        "x": 20.7916,
+        "y": -6.8733
+      },
+      "Least Squares": {
+        "x": 24.7504,
+        "y": -4.7174
+      },
+      "LS + Huber": {
+        "x": 25.2553,
+        "y": -4.6928
+      },
+      "LS + Huber + RAIM": {
+        "x": 25.2553,
+        "y": -4.6928
+      }
+    },
+    "70:4c:a5:60:84:3b": {
+      "Weighted Centroid": {
+        "x": 25.565,
+        "y": -10.8966
+      },
+      "Top-K Centroid": {
+        "x": 24.7325,
+        "y": -12.254
+      },
+      "Triangulation": {
+        "x": 35.6118,
+        "y": -46.3085
+      },
+      "Least Squares": {
+        "x": 27.1244,
+        "y": -12.2266
+      },
+      "LS + Huber": {
+        "x": 26.041,
+        "y": -12.4564
+      },
+      "LS + Huber + RAIM": {
+        "x": 26.041,
+        "y": -12.4564
+      }
+    },
+    "00:a3:8e:67:9b:c3": {
+      "Weighted Centroid": {
+        "x": 26.2477,
+        "y": -1.8223
+      },
+      "Top-K Centroid": {
+        "x": 26.5588,
+        "y": -0.9432
+      },
+      "Triangulation": {
+        "x": 25.6516,
+        "y": -4.1385
+      },
+      "Least Squares": {
+        "x": 30.3258,
+        "y": 7.5527
+      },
+      "LS + Huber": {
+        "x": 30.433,
+        "y": 7.9248
+      },
+      "LS + Huber + RAIM": {
+        "x": 30.433,
+        "y": 7.9248
+      }
+    },
+    "00:a3:8e:67:9b:ca": {
+      "Weighted Centroid": {
+        "x": 27.2188,
+        "y": -1.6229
+      },
+      "Top-K Centroid": {
+        "x": 27.6365,
+        "y": -1.0223
+      },
+      "Triangulation": {
+        "x": 26.7641,
+        "y": -3.8393
+      },
+      "Least Squares": {
+        "x": 30.3315,
+        "y": 6.0237
+      },
+      "LS + Huber": {
+        "x": 30.4845,
+        "y": 6.2118
+      },
+      "LS + Huber + RAIM": {
+        "x": 30.4845,
+        "y": 6.2118
+      }
+    },
+    "b0:35:9f:8a:3a:a9": {
+      "Weighted Centroid": {
+        "x": 17.8782,
+        "y": -11.2456
+      },
+      "Top-K Centroid": {
+        "x": 17.6804,
+        "y": -11.3715
+      },
+      "Triangulation": {
+        "x": 20.3363,
+        "y": -11.0426
+      },
+      "GP Regression": {
+        "x": 18.3749,
+        "y": -10.3014
+      },
+      "Least Squares": {
+        "x": 18.7973,
+        "y": -10.863
+      },
+      "LS + Huber": {
+        "x": 18.7973,
+        "y": -10.863
+      },
+      "LS + Huber + RAIM": {
+        "x": 18.7973,
+        "y": -10.863
+      },
+      "Filtered LS+Huber": {
+        "x": 18.7737,
+        "y": -10.8467
+      },
+      "Global LS+Huber": {
+        "x": 18.7973,
+        "y": -10.863
+      },
+      "Ensemble": {
+        "x": 18.6925,
+        "y": -10.9177
+      },
+      "Heatmap Peak": {
+        "x": 18.4,
+        "y": -9.0
+      }
+    },
+    "00:a3:8e:67:9b:c2": {
+      "Weighted Centroid": {
+        "x": 26.5305,
+        "y": -1.1994
+      },
+      "Top-K Centroid": {
+        "x": 26.5071,
+        "y": -0.738
+      },
+      "Triangulation": {
+        "x": 26.7312,
+        "y": -2.8599
+      },
+      "Least Squares": {
+        "x": 29.0198,
+        "y": 5.1713
+      },
+      "LS + Huber": {
+        "x": 28.5538,
+        "y": 4.0432
+      },
+      "LS + Huber + RAIM": {
+        "x": 28.5538,
+        "y": 4.0432
+      }
+    },
+    "00:a3:8e:67:9b:c1": {
+      "Weighted Centroid": {
+        "x": 26.1119,
+        "y": -1.4427
+      },
+      "Top-K Centroid": {
+        "x": 25.7882,
+        "y": -0.6784
+      },
+      "Triangulation": {
+        "x": 25.8085,
+        "y": -3.1816
+      },
+      "Least Squares": {
+        "x": 29.2089,
+        "y": 6.5131
+      },
+      "LS + Huber": {
+        "x": 28.1777,
+        "y": 4.563
+      },
+      "LS + Huber + RAIM": {
+        "x": 28.1777,
+        "y": 4.563
+      }
+    },
+    "70:4c:a5:60:82:88": {
+      "Weighted Centroid": {
+        "x": 20.1687,
+        "y": 0.3931
+      },
+      "Top-K Centroid": {
+        "x": 19.5662,
+        "y": 0.7099
+      },
+      "Triangulation": {
+        "x": 20.7554,
+        "y": 8.2762
+      },
+      "Least Squares": {
+        "x": 20.3126,
+        "y": 7.2586
+      },
+      "LS + Huber": {
+        "x": 20.7429,
+        "y": 7.1287
+      },
+      "LS + Huber + RAIM": {
+        "x": 20.7429,
+        "y": 7.1287
+      }
+    },
+    "70:4c:a5:60:89:18": {
+      "Weighted Centroid": {
+        "x": 17.0763,
+        "y": 0.2624
+      },
+      "Top-K Centroid": {
+        "x": 17.8451,
+        "y": 1.0055
+      },
+      "Triangulation": {
+        "x": 26.076,
+        "y": -15.3629
+      },
+      "Least Squares": {
+        "x": 14.4759,
+        "y": 0.2971
+      },
+      "LS + Huber": {
+        "x": 15.7227,
+        "y": -0.5948
+      },
+      "LS + Huber + RAIM": {
+        "x": 15.7227,
+        "y": -0.5948
+      }
+    },
+    "00:a3:8e:67:9b:c0": {
+      "Weighted Centroid": {
+        "x": 27.7869,
+        "y": -1.6154
+      },
+      "Top-K Centroid": {
+        "x": 28.7485,
+        "y": -1.6585
+      },
+      "Triangulation": {
+        "x": 27.5395,
+        "y": -1.9432
+      },
+      "Least Squares": {
+        "x": 28.5777,
+        "y": 3.9034
+      },
+      "LS + Huber": {
+        "x": 28.1638,
+        "y": 4.425
+      },
+      "LS + Huber + RAIM": {
+        "x": 28.1638,
+        "y": 4.425
+      }
+    },
+    "70:4c:a5:64:ad:a8": {
+      "Weighted Centroid": {
+        "x": 30.4787,
+        "y": -9.0566
+      },
+      "Top-K Centroid": {
+        "x": 31.456,
+        "y": -10.0052
+      },
+      "Triangulation": {
+        "x": 48.7315,
+        "y": -20.2782
+      },
+      "Least Squares": {
+        "x": 30.5918,
+        "y": -11.291
+      },
+      "LS + Huber": {
+        "x": 30.5918,
+        "y": -11.291
+      },
+      "LS + Huber + RAIM": {
+        "x": 30.5918,
+        "y": -11.291
+      }
+    },
+    "70:4c:a5:64:ad:ab": {
+      "Weighted Centroid": {
+        "x": 31.2017,
+        "y": -7.0701
+      },
+      "Top-K Centroid": {
+        "x": 31.5942,
+        "y": -5.5913
+      },
+      "Triangulation": {
+        "x": 42.6487,
+        "y": -0.5222
+      },
+      "Least Squares": {
+        "x": 37.9007,
+        "y": -6.5118
+      },
+      "LS + Huber": {
+        "x": 37.9006,
+        "y": -6.5118
+      },
+      "LS + Huber + RAIM": {
+        "x": 37.9006,
+        "y": -6.5118
+      }
+    },
+    "70:4c:a5:64:ad:a9": {
+      "Weighted Centroid": {
+        "x": 31.4332,
+        "y": -7.4968
+      },
+      "Top-K Centroid": {
+        "x": 31.7191,
+        "y": -7.4165
+      },
+      "Triangulation": {
+        "x": 14.5765,
+        "y": -1.0028
+      },
+      "Least Squares": {
+        "x": 45.7838,
+        "y": -6.5137
+      },
+      "LS + Huber": {
+        "x": 45.7838,
+        "y": -6.5137
+      },
+      "LS + Huber + RAIM": {
+        "x": 45.7838,
+        "y": -6.5137
+      }
+    },
+    "4c:77:6d:dd:66:42": {
+      "Weighted Centroid": {
+        "x": 20.8091,
+        "y": -13.1894
+      },
+      "Top-K Centroid": {
+        "x": 21.1979,
+        "y": -13.9452
+      },
+      "Triangulation": {
+        "x": 22.7749,
+        "y": -10.5805
+      },
+      "Least Squares": {
+        "x": 21.2986,
+        "y": -11.9815
+      },
+      "LS + Huber": {
+        "x": 21.2986,
+        "y": -11.9815
+      },
+      "LS + Huber + RAIM": {
+        "x": 21.2986,
+        "y": -11.9815
+      }
+    },
+    "70:4c:a5:60:84:38": {
+      "Weighted Centroid": {
+        "x": 25.6304,
+        "y": -11.5111
+      },
+      "Top-K Centroid": {
+        "x": 23.7977,
+        "y": -13.0702
+      },
+      "Triangulation": {
+        "x": 23.3587,
+        "y": -49.7453
+      },
+      "Least Squares": {
+        "x": 23.2909,
+        "y": -20.1105
+      },
+      "LS + Huber": {
+        "x": 23.0012,
+        "y": -19.8092
+      },
+      "LS + Huber + RAIM": {
+        "x": 23.0012,
+        "y": -19.8092
+      }
+    },
+    "70:4c:a5:60:84:39": {
+      "Weighted Centroid": {
+        "x": 25.8933,
+        "y": -10.4717
+      },
+      "Top-K Centroid": {
+        "x": 24.4071,
+        "y": -11.4379
+      },
+      "Triangulation": {
+        "x": -10.3885,
+        "y": 13.1321
+      },
+      "Least Squares": {
+        "x": 26.1892,
+        "y": -12.2761
+      },
+      "LS + Huber": {
+        "x": 58.9271,
+        "y": -50.0
+      },
+      "LS + Huber + RAIM": {
+        "x": 58.9271,
+        "y": -50.0
+      }
+    },
+    "70:4c:a5:60:84:3a": {
+      "Weighted Centroid": {
+        "x": 26.2077,
+        "y": -10.9059
+      },
+      "Top-K Centroid": {
+        "x": 24.5747,
+        "y": -12.2681
+      },
+      "Triangulation": {
+        "x": -11.8259,
+        "y": 5.8299
+      },
+      "Least Squares": {
+        "x": 24.4646,
+        "y": -26.0692
+      },
+      "LS + Huber": {
+        "x": 24.4647,
+        "y": -26.0698
+      },
+      "LS + Huber + RAIM": {
+        "x": 24.4647,
+        "y": -26.0698
+      }
+    },
+    "12:59:bb:ae:03:ca": {
+      "Weighted Centroid": {
+        "x": 29.4379,
+        "y": -8.1488
+      },
+      "Top-K Centroid": {
+        "x": 31.0478,
+        "y": -5.3743
+      },
+      "Triangulation": {
+        "x": 34.9479,
+        "y": 16.5905
+      },
+      "Least Squares": {
+        "x": 33.2832,
+        "y": -1.7112
+      },
+      "LS + Huber": {
+        "x": 33.2835,
+        "y": -1.7116
+      },
+      "LS + Huber + RAIM": {
+        "x": 33.2835,
+        "y": -1.7116
+      }
+    },
+    "4c:77:6d:dd:66:41": {
+      "Weighted Centroid": {
+        "x": 21.6085,
+        "y": -13.1959
+      },
+      "Top-K Centroid": {
+        "x": 21.6104,
+        "y": -14.0901
+      },
+      "Triangulation": {
+        "x": 23.446,
+        "y": -11.2602
+      },
+      "Least Squares": {
+        "x": 21.3645,
+        "y": -12.6889
+      },
+      "LS + Huber": {
+        "x": 21.2892,
+        "y": -12.7141
+      },
+      "LS + Huber + RAIM": {
+        "x": 21.2892,
+        "y": -12.7141
+      }
+    },
+    "4c:77:6d:dd:66:43": {
+      "Weighted Centroid": {
+        "x": 21.0912,
+        "y": -13.4934
+      },
+      "Top-K Centroid": {
+        "x": 21.4454,
+        "y": -14.2535
+      },
+      "Triangulation": {
+        "x": 22.625,
+        "y": -11.4219
+      },
+      "Least Squares": {
+        "x": 20.2372,
+        "y": -17.8974
+      },
+      "LS + Huber": {
+        "x": 20.2372,
+        "y": -17.8974
+      },
+      "LS + Huber + RAIM": {
+        "x": 20.2372,
+        "y": -17.8974
+      }
+    },
+    "5e:60:ba:4a:ad:85": {
+      "Weighted Centroid": {
+        "x": 28.3177,
+        "y": -12.5765
+      },
+      "Top-K Centroid": {
+        "x": 31.0361,
+        "y": -12.9966
+      },
+      "Triangulation": {
+        "x": 72.8016,
+        "y": -30.8832
+      },
+      "Least Squares": {
+        "x": 32.9178,
+        "y": -14.9846
+      },
+      "LS + Huber": {
+        "x": 32.9178,
+        "y": -14.9846
+      },
+      "LS + Huber + RAIM": {
+        "x": 32.9178,
+        "y": -14.9846
+      }
+    }
+  }
+}

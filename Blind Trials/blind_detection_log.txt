@@ -1,0 +1,186 @@
+========================================================================
+  Blind Hotspot Detector
+========================================================================
+  Blind Trials root : C:\Users\user\OneDrive - post.bgu.ac.il\Priyanka_drive\2. Humanoid Robot\0. RogueRover\.submission\Experiments\Data-20260218T094747Z-1-001\Blind Trials
+  MAC lookup        : macvendors.com (no key)
+
+========================================================================
+STEP 1 — Parsing raw .log files
+========================================================================
+  Parsed 984 records from 22_02_2026/Evening/2026_02_22_16_54_49_0/
+
+  Total records : 984
+  Unique SSIDs  : 32
+  Unique BSSIDs : 73
+  Session       : Evening  (2026_02_22_16_54_49_0)
+
+========================================================================
+STEP 2 — IDENTIFICATION: Online MAC-Vendor (OUI) Lookup
+========================================================================
+  Querying online database for each unique BSSID …
+
+  [  1/73]  56:c4:5f:ed:aa:9a  →  Unknown  [LA-MAC]
+  [  2/73]  00:a3:8e:67:9b:c0  →  Cisco Systems, Inc
+  [  3/73]  4c:77:6d:dd:66:40  →  Cisco Systems, Inc
+  [  4/73]  4c:77:6d:dd:ae:40  →  Cisco Systems, Inc
+  [  5/73]  4c:bc:98:14:69:df  →  JSC NIC
+  [  6/73]  10:62:eb:75:5f:96  →  D-Link International
+  [  7/73]  32:13:8b:5e:8d:0c  →  Unknown  [LA-MAC]
+  [  8/73]  00:04:ea:3c:79:f2  →  Hewlett Packard
+  [  9/73]  5e:60:ba:4a:ad:85  →  Unknown  [LA-MAC]
+  [ 10/73]  2c:58:b9:08:f0:a3  →  HP Inc.
+  [ 11/73]  a2:9f:10:93:53:a3  →  Unknown  [LA-MAC]
+  [ 12/73]  e4:a4:1c:7c:79:41  →  Cisco Systems, Inc
+  [ 13/73]  48:ee:0c:3e:af:e4  →  D-Link International
+  [ 14/73]  e4:6f:13:71:c7:2a  →  D-Link International
+  [ 15/73]  ca:c9:a3:8a:0d:e6  →  Unknown  [LA-MAC]
+  [ 16/73]  8c:fd:de:15:26:94  →  Sagemcom Broadband SAS
+  [ 17/73]  6a:84:4f:ff:e4:0d  →  Unknown  [LA-MAC]
+  [ 18/73]  aa:8e:83:15:c4:3d  →  Unknown  [LA-MAC]
+  [ 19/73]  14:ae:db:be:c2:f2  →  VTech Telecommunications Ltd.
+  [ 20/73]  04:01:a1:90:f9:b8  →  Fortinet, Inc.
+  [ 21/73]  70:4c:a5:60:6a:89  →  Fortinet, Inc.
+  [ 22/73]  70:4c:a5:60:82:89  →  Fortinet, Inc.
+  [ 23/73]  70:4c:a5:60:84:39  →  Fortinet, Inc.
+  [ 24/73]  70:4c:a5:60:88:a1  →  Fortinet, Inc.
+  [ 25/73]  70:4c:a5:60:89:19  →  Fortinet, Inc.
+  [ 26/73]  70:4c:a5:60:89:d9  →  Fortinet, Inc.
+  [ 27/73]  70:4c:a5:60:8a:99  →  Fortinet, Inc.
+  [ 28/73]  70:4c:a5:60:8c:49  →  Fortinet, Inc.
+  [ 29/73]  70:4c:a5:64:ad:a9  →  Fortinet, Inc.
+  [ 30/73]  70:4c:a5:60:6a:8a  →  Fortinet, Inc.
+  [ 31/73]  70:4c:a5:60:82:8a  →  Fortinet, Inc.
+  [ 32/73]  70:4c:a5:60:84:3a  →  Fortinet, Inc.
+  [ 33/73]  70:4c:a5:60:88:a2  →  Fortinet, Inc.
+  [ 34/73]  70:4c:a5:60:89:1a  →  Fortinet, Inc.
+  [ 35/73]  70:4c:a5:60:89:da  →  Fortinet, Inc.
+  [ 36/73]  70:4c:a5:60:8a:9a  →  Fortinet, Inc.
+  [ 37/73]  70:4c:a5:60:8c:4a  →  Fortinet, Inc.
+  [ 38/73]  70:4c:a5:64:ad:a8  →  Fortinet, Inc.
+  [ 39/73]  00:a3:8e:67:9b:c2  →  Cisco Systems, Inc
+  [ 40/73]  4c:77:6d:dd:66:42  →  Cisco Systems, Inc
+  [ 41/73]  4c:77:6d:dd:ae:42  →  Cisco Systems, Inc
+  [ 42/73]  70:4c:a5:64:be:10  →  Fortinet, Inc.
+  [ 43/73]  70:4c:a5:64:be:15  →  Fortinet, Inc.
+  [ 44/73]  70:4c:a5:60:6a:8b  →  Fortinet, Inc.
+  [ 45/73]  70:4c:a5:60:82:88  →  Fortinet, Inc.
+  [ 46/73]  70:4c:a5:60:82:8b  →  Fortinet, Inc.
+  [ 47/73]  70:4c:a5:60:84:38  →  Fortinet, Inc.
+  [ 48/73]  70:4c:a5:60:84:3b  →  Fortinet, Inc.
+  [ 49/73]  70:4c:a5:60:88:a0  →  Fortinet, Inc.
+  [ 50/73]  70:4c:a5:60:88:a3  →  Fortinet, Inc.
+  [ 51/73]  70:4c:a5:60:89:18  →  Fortinet, Inc.
+  [ 52/73]  70:4c:a5:60:89:1b  →  Fortinet, Inc.
+  [ 53/73]  70:4c:a5:60:89:d8  →  Fortinet, Inc.
+  [ 54/73]  70:4c:a5:60:89:db  →  Fortinet, Inc.
+  [ 55/73]  70:4c:a5:60:8a:98  →  Fortinet, Inc.
+  [ 56/73]  70:4c:a5:60:8a:9b  →  Fortinet, Inc.
+  [ 57/73]  70:4c:a5:60:8c:48  →  Fortinet, Inc.
+  [ 58/73]  70:4c:a5:60:8c:4b  →  Fortinet, Inc.
+  [ 59/73]  98:de:d0:d0:b0:f0  →  TP-LINK TECHNOLOGIES CO.,LTD.
+  [ 60/73]  70:4c:a5:64:ad:ab  →  Fortinet, Inc.
+  [ 61/73]  d8:0d:17:7f:4d:4e  →  TP-LINK TECHNOLOGIES CO.,LTD.
+  [ 62/73]  f6:cb:9f:ed:f3:75  →  Unknown  [LA-MAC]
+  [ 63/73]  00:a3:8e:67:9b:c1  →  Cisco Systems, Inc
+  [ 64/73]  4c:77:6d:dd:66:41  →  Cisco Systems, Inc
+  [ 65/73]  4c:77:6d:dd:ae:41  →  Cisco Systems, Inc
+  [ 66/73]  00:a3:8e:67:9b:ca  →  Cisco Systems, Inc
+  [ 67/73]  4c:77:6d:dd:66:4a  →  Cisco Systems, Inc
+  [ 68/73]  4c:77:6d:dd:ae:4a  →  Cisco Systems, Inc
+  [ 69/73]  00:a3:8e:67:9b:c3  →  Cisco Systems, Inc
+  [ 70/73]  4c:77:6d:dd:66:43  →  Cisco Systems, Inc
+  [ 71/73]  4c:77:6d:dd:ae:43  →  Cisco Systems, Inc
+  [ 72/73]  fc:ec:da:f1:38:f0  →  Ubiquiti Inc
+  [ 73/73]  28:ee:52:33:6f:70  →  TP-LINK TECHNOLOGIES CO.,LTD.
+
+========================================================================
+STEP 3 — BLIND DETECTION: Rogue-Likelihood Scoring
+========================================================================
+  Score threshold : 0.5  (LA-MAC=+1.5 · mobile-vendor=+1.0 · hotspot-SSID=+1.0)
+
+  Flagged as rogue :   8 AP(s)
+  Clean (infra)    :  65 AP(s)
+
+  [ROGUE]  score=+2.5  AndroidAP1c2e                   56:c4:5f:ed:aa:9a  vendor=Unknown
+             → locally-administered (randomized) MAC address
+             → hotspot SSID pattern matched: 'AndroidAP1c2e'
+  [ROGUE]  score=+2.5  Galaxy_1395                     aa:8e:83:15:c4:3d  vendor=Unknown
+             → locally-administered (randomized) MAC address
+             → hotspot SSID pattern matched: 'Galaxy_1395'
+  [ROGUE]  score=+2.5  Galaxy F62e1f3                  6a:84:4f:ff:e4:0d  vendor=Unknown
+             → locally-administered (randomized) MAC address
+             → hotspot SSID pattern matched: 'Galaxy F62e1f3'
+  [ROGUE]  score=+1.5  YGgalaxy                        f6:cb:9f:ed:f3:75  vendor=Unknown
+             → locally-administered (randomized) MAC address
+  [ROGUE]  score=+1.5  ESP-8A0DE6                      ca:c9:a3:8a:0d:e6  vendor=Unknown
+             → locally-administered (randomized) MAC address
+  [ROGUE]  score=+0.5  DIRECT-85-HP OfficeJet Pro 7740  5e:60:ba:4a:ad:85  vendor=Unknown
+             → locally-administered (randomized) MAC address
+             → known infrastructure SSID: 'DIRECT-85-HP OfficeJet Pro 7740'
+  [ROGUE]  score=+0.5  DIRECT-0C-HP Laser 137fnw       32:13:8b:5e:8d:0c  vendor=Unknown
+             → locally-administered (randomized) MAC address
+             → known infrastructure SSID: 'DIRECT-0C-HP Laser 137fnw'
+  [ROGUE]  score=+0.5  DIRECT-P5Xerox (R) B235 MF-5cac  a2:9f:10:93:53:a3  vendor=Unknown
+             → locally-administered (randomized) MAC address
+             → known infrastructure SSID: 'DIRECT-P5Xerox (R) B235 MF-5cac'
+
+========================================================================
+STEP 4 — LOCALIZATION
+========================================================================
+
+  SKIP  AndroidAP1c2e  (1 pts < 3)
+
+  DIRECT-0C-HP Laser 137fnw  (32:13:8b:5e:8d:0c)  pts=35
+    WCL         est=( 10.119,  -6.374)  err=?  ◄ best
+    ExpWCL      est=( 11.242,  -6.607)  err=?
+    LS_Huber    est=(  8.895, -12.226)  err=?
+    Ensemble    est=( 10.681,  -6.490)  err=?
+
+  DIRECT-85-HP OfficeJet Pro 7740  (5e:60:ba:4a:ad:85)  pts=3
+    WCL         est=( 22.354, -14.551)  err=?  ◄ best
+    ExpWCL      est=( 22.354, -14.551)  err=?
+    LS_Huber    est=( 22.354, -14.551)  err=?
+    Ensemble    est=( 22.354, -14.551)  err=?
+
+  DIRECT-P5Xerox (R) B235 MF-5cac  (a2:9f:10:93:53:a3)  pts=12
+    WCL         est=( 27.794,  -7.516)  err=?  ◄ best
+    ExpWCL      est=( 27.247,  -8.368)  err=?
+    LS_Huber    est=( 32.011,  -7.861)  err=?
+    Ensemble    est=( 29.017,  -7.915)  err=?
+
+  ESP-8A0DE6  (ca:c9:a3:8a:0d:e6)  pts=3
+    WCL         est=( -2.190,  -2.344)  err=?  ◄ best
+    ExpWCL      est=( -5.170,  -0.982)  err=?
+    LS_Huber    est=( -2.468,   4.000)  err=?
+    Ensemble    est=( -3.680,  -1.663)  err=?
+
+  Galaxy F62e1f3  (6a:84:4f:ff:e4:0d)  pts=23
+  True location : (17.37, -11.45)
+    WCL         est=( 17.437, -11.056)  err=0.400 m
+    ExpWCL      est=( 16.650, -11.437)  err=0.720 m
+    LS_Huber    est=( 18.578, -11.021)  err=1.282 m
+    Ensemble    est=( 17.555, -11.171)  err=0.335 m  ◄ best
+
+  Galaxy_1395  (aa:8e:83:15:c4:3d)  pts=26
+  True location : (-1.03, -4.03)
+    WCL         est=( -2.867,  -4.161)  err=1.842 m  ◄ best
+    ExpWCL      est=( -4.308,  -4.290)  err=3.288 m
+    LS_Huber    est=( -4.048,  -5.257)  err=3.258 m
+    Ensemble    est=( -3.741,  -4.569)  err=2.764 m
+
+  YGgalaxy  (f6:cb:9f:ed:f3:75)  pts=14
+    WCL         est=( 23.298,  -9.210)  err=?  ◄ best
+    ExpWCL      est=( 22.625,  -8.614)  err=?
+    LS_Huber    est=( 21.990,  -6.280)  err=?
+    Ensemble    est=( 22.638,  -8.035)  err=?
+
+========================================================================
+SUMMARY
+========================================================================
+  Galaxy F62e1f3                  best=Ensemble  0.335 m
+  Galaxy_1395                     best=WCL  1.842 m
+
+  Results  → C:\Users\user\OneDrive - post.bgu.ac.il\Priyanka_drive\2. Humanoid Robot\0. RogueRover\.submission\Experiments\Data-20260218T094747Z-1-001\Blind Trials\blind_detection_results.csv
+  AP scores → C:\Users\user\OneDrive - post.bgu.ac.il\Priyanka_drive\2. Humanoid Robot\0. RogueRover\.submission\Experiments\Data-20260218T094747Z-1-001\Blind Trials\blind_detection_scored_aps.csv
+
+Done.

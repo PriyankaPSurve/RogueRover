@@ -1,0 +1,234 @@
+WiFi AP Location Approximations
+Generated: 2026-02-19 12:21:33
+========================================================================================================================
+
+BSSID                SSID                           Method                 Position (x, y)        Measurements  
+------------------------------------------------------------------------------------------------------------------------
+00:a3:8e:67:9b:c0    BGU-WIFI                       Weighted Centroid      (  26.894,   -2.348)   12            
+00:a3:8e:67:9b:c0    BGU-WIFI                       Top-K Centroid         (  26.353,   -1.318)   12            
+00:a3:8e:67:9b:c0    BGU-WIFI                       Triangulation          (  25.286,   -5.296)   12            
+00:a3:8e:67:9b:c1    eduroam                        Weighted Centroid      (  27.124,   -2.422)   13            
+00:a3:8e:67:9b:c1    eduroam                        Top-K Centroid         (  26.723,   -1.442)   13            
+00:a3:8e:67:9b:c1    eduroam                        Triangulation          (  25.528,   -5.319)   13            
+00:a3:8e:67:9b:c2    SOP                            Weighted Centroid      (  27.114,   -2.204)   15            
+00:a3:8e:67:9b:c2    SOP                            Top-K Centroid         (  26.715,   -1.265)   15            
+00:a3:8e:67:9b:c2    SOP                            Triangulation          (  25.884,   -4.910)   15            
+00:a3:8e:67:9b:c3    just4visitors                  Weighted Centroid      (  26.829,   -2.251)   12            
+00:a3:8e:67:9b:c3    just4visitors                  Top-K Centroid         (  26.518,   -1.308)   12            
+00:a3:8e:67:9b:c3    just4visitors                  Triangulation          (  25.360,   -5.139)   12            
+00:a3:8e:67:9b:ca    iotred                         Weighted Centroid      (  27.292,   -2.671)   15            
+00:a3:8e:67:9b:ca    iotred                         Top-K Centroid         (  27.815,   -1.916)   15            
+00:a3:8e:67:9b:ca    iotred                         Triangulation          (  25.429,   -5.996)   15            
+04:01:a1:90:f9:b8    LNWork                         Weighted Centroid      (  -1.949,   -4.168)   18            
+04:01:a1:90:f9:b8    LNWork                         Top-K Centroid         (  -3.774,   -4.234)   18            
+04:01:a1:90:f9:b8    LNWork                         Triangulation          (  -9.250,   15.374)   18            
+10:62:eb:75:5f:96    CBG                            Weighted Centroid      (  20.167,  -12.103)   29            
+10:62:eb:75:5f:96    CBG                            Top-K Centroid         (  19.736,  -13.506)   29            
+10:62:eb:75:5f:96    CBG                            Triangulation          (  19.718,   -3.445)   29            
+14:91:82:71:b2:01    \x00\x00\x00\x00\x00\x00\x00   Weighted Centroid      (  -2.586,   -2.833)   4             
+14:91:82:71:b2:01    \x00\x00\x00\x00\x00\x00\x00   Top-K Centroid         (  -2.586,   -2.833)   4             
+14:91:82:71:b2:01    \x00\x00\x00\x00\x00\x00\x00   Triangulation          ( -17.329,   40.878)   4             
+14:ae:db:be:c2:f2    HILANBR                        Weighted Centroid      (   3.817,   -1.242)   13            
+14:ae:db:be:c2:f2    HILANBR                        Top-K Centroid         (   5.813,   -1.951)   13            
+14:ae:db:be:c2:f2    HILANBR                        Triangulation          (  31.050,    6.311)   13            
+28:ee:52:33:6f:70    yoyonet                        Weighted Centroid      (  17.429,  -12.062)   13            
+28:ee:52:33:6f:70    yoyonet                        Top-K Centroid         (  17.275,  -12.556)   13            
+28:ee:52:33:6f:70    yoyonet                        Triangulation          (  19.865,   -9.063)   13            
+2c:58:b9:08:f0:a3    DIRECT-A2-HP DeskJet 2800 series Weighted Centroid      (   4.429,   -5.406)   24            
+2c:58:b9:08:f0:a3    DIRECT-A2-HP DeskJet 2800 series Top-K Centroid         (   1.998,   -5.175)   24            
+2c:58:b9:08:f0:a3    DIRECT-A2-HP DeskJet 2800 series Triangulation          (   2.750,    3.560)   24            
+32:13:8b:5e:8d:0c    DIRECT-0C-HP Laser 137fnw      Weighted Centroid      (   8.198,   -5.960)   36            
+32:13:8b:5e:8d:0c    DIRECT-0C-HP Laser 137fnw      Top-K Centroid         (   9.944,   -6.397)   36            
+32:13:8b:5e:8d:0c    DIRECT-0C-HP Laser 137fnw      Triangulation          (   8.198,   -6.839)   36            
+32:a0:09:cb:26:de    Galaxy                         Weighted Centroid      (  24.330,   -8.579)   26            
+32:a0:09:cb:26:de    Galaxy                         Top-K Centroid         (  24.940,   -8.676)   26            
+32:a0:09:cb:26:de    Galaxy                         Triangulation          (  24.297,  -12.282)   26            
+32:a0:09:cb:26:de    Galaxy                         GP Regression          (  24.336,   -8.376)   26            
+40:c7:3c:8b:c8:79    Laptop-181938                  Weighted Centroid      (   3.383,   -2.161)   22            
+40:c7:3c:8b:c8:79    Laptop-181938                  Top-K Centroid         (   2.527,   -0.223)   22            
+40:c7:3c:8b:c8:79    Laptop-181938                  Triangulation          (   2.183,   -9.185)   22            
+40:c7:3c:8b:c8:79    Laptop-181938                  GP Regression          (   1.045,    3.068)   22            
+48:ee:0c:3e:af:e4    ECI Building 4-2               Weighted Centroid      (  18.307,   -5.295)   24            
+48:ee:0c:3e:af:e4    ECI Building 4-2               Top-K Centroid         (  17.497,   -5.403)   24            
+48:ee:0c:3e:af:e4    ECI Building 4-2               Triangulation          (  31.849,   -7.412)   24            
+4c:77:6d:dd:66:40    BGU-WIFI                       Weighted Centroid      (  21.078,  -14.124)   14            
+4c:77:6d:dd:66:40    BGU-WIFI                       Top-K Centroid         (  21.209,  -14.334)   14            
+4c:77:6d:dd:66:40    BGU-WIFI                       Triangulation          (  20.651,  -16.180)   14            
+4c:77:6d:dd:66:41    eduroam                        Weighted Centroid      (  21.437,  -13.955)   14            
+4c:77:6d:dd:66:41    eduroam                        Top-K Centroid         (  21.552,  -14.382)   14            
+4c:77:6d:dd:66:41    eduroam                        Triangulation          (  22.416,  -12.214)   14            
+4c:77:6d:dd:66:42    SOP                            Weighted Centroid      (  21.046,  -14.061)   13            
+4c:77:6d:dd:66:42    SOP                            Top-K Centroid         (  21.240,  -14.324)   13            
+4c:77:6d:dd:66:42    SOP                            Triangulation          (  21.313,  -12.500)   13            
+4c:77:6d:dd:66:43    just4visitors                  Weighted Centroid      (  20.567,  -13.916)   14            
+4c:77:6d:dd:66:43    just4visitors                  Top-K Centroid         (  20.953,  -14.246)   14            
+4c:77:6d:dd:66:43    just4visitors                  Triangulation          (  20.767,  -12.991)   14            
+4c:77:6d:dd:66:4a    iotred                         Weighted Centroid      (  22.056,  -14.155)   13            
+4c:77:6d:dd:66:4a    iotred                         Top-K Centroid         (  22.514,  -14.515)   13            
+4c:77:6d:dd:66:4a    iotred                         Triangulation          (  23.132,  -12.340)   13            
+4c:77:6d:dd:ae:40    BGU-WIFI                       Weighted Centroid      (   3.918,   -0.245)   25            
+4c:77:6d:dd:ae:40    BGU-WIFI                       Top-K Centroid         (   3.578,    0.805)   25            
+4c:77:6d:dd:ae:40    BGU-WIFI                       Triangulation          (   2.865,   -1.808)   25            
+4c:77:6d:dd:ae:41    eduroam                        Weighted Centroid      (   4.830,   -0.623)   25            
+4c:77:6d:dd:ae:41    eduroam                        Top-K Centroid         (   5.446,    0.178)   25            
+4c:77:6d:dd:ae:41    eduroam                        Triangulation          (   3.291,   -2.099)   25            
+4c:77:6d:dd:ae:42    SOP                            Weighted Centroid      (   4.595,   -0.440)   23            
+4c:77:6d:dd:ae:42    SOP                            Top-K Centroid         (   5.300,    0.344)   23            
+4c:77:6d:dd:ae:42    SOP                            Triangulation          (   3.465,   -1.741)   23            
+4c:77:6d:dd:ae:43    just4visitors                  Weighted Centroid      (   3.664,    0.281)   25            
+4c:77:6d:dd:ae:43    just4visitors                  Top-K Centroid         (   2.888,    1.106)   25            
+4c:77:6d:dd:ae:43    just4visitors                  Triangulation          (   2.632,   -1.346)   25            
+4c:77:6d:dd:ae:4a    iotred                         Weighted Centroid      (   3.967,    0.403)   24            
+4c:77:6d:dd:ae:4a    iotred                         Top-K Centroid         (   3.937,    0.948)   24            
+4c:77:6d:dd:ae:4a    iotred                         Triangulation          (   3.256,   -1.296)   24            
+4c:bc:98:14:69:df    BOON_1469DF                    Weighted Centroid      (   3.915,   -3.854)   11            
+4c:bc:98:14:69:df    BOON_1469DF                    Top-K Centroid         (   4.334,   -4.972)   11            
+4c:bc:98:14:69:df    BOON_1469DF                    Triangulation          (   2.850,  -34.834)   11            
+5e:60:ba:4a:ad:85    DIRECT-85-HP OfficeJet Pro 7740 Weighted Centroid      (  23.197,  -13.694)   6             
+5e:60:ba:4a:ad:85    DIRECT-85-HP OfficeJet Pro 7740 Top-K Centroid         (  21.040,  -14.092)   6             
+5e:60:ba:4a:ad:85    DIRECT-85-HP OfficeJet Pro 7740 Triangulation          ( -17.010,  -21.776)   6             
+60:f2:62:40:da:5d    Laptop-123456                  Weighted Centroid      (  29.457,  -12.000)   33            
+60:f2:62:40:da:5d    Laptop-123456                  Top-K Centroid         (  31.601,  -13.065)   33            
+60:f2:62:40:da:5d    Laptop-123456                  Triangulation          (  29.380,  -12.316)   33            
+60:f2:62:40:da:5d    Laptop-123456                  GP Regression          (  30.508,  -16.558)   33            
+6a:19:8d:8e:82:b0    AndroidN                       Weighted Centroid      (   0.084,    1.035)   8             
+6a:19:8d:8e:82:b0    AndroidN                       Top-K Centroid         (  -1.577,    1.792)   8             
+6a:19:8d:8e:82:b0    AndroidN                       Triangulation          (  -4.853,   30.600)   8             
+6a:84:4f:ff:e4:0d    Galaxy F62e1f3                 Weighted Centroid      (  31.577,  -12.025)   24            
+6a:84:4f:ff:e4:0d    Galaxy F62e1f3                 Top-K Centroid         (  32.045,  -12.973)   24            
+6a:84:4f:ff:e4:0d    Galaxy F62e1f3                 Triangulation          (  35.000,  -15.230)   24            
+6a:84:4f:ff:e4:0d    Galaxy F62e1f3                 GP Regression          (  34.405,  -12.681)   24            
+70:4c:a5:60:6a:8a    Ribbon-Guest                   Weighted Centroid      (  -5.665,   -1.853)   5             
+70:4c:a5:60:6a:8a    Ribbon-Guest                   Top-K Centroid         (  -5.665,   -1.853)   5             
+70:4c:a5:60:6a:8a    Ribbon-Guest                   Triangulation          (  34.716,   20.813)   5             
+70:4c:a5:60:82:88                                   Weighted Centroid      (  20.419,    0.451)   10            
+70:4c:a5:60:82:88                                   Top-K Centroid         (  19.599,    0.714)   10            
+70:4c:a5:60:82:88                                   Triangulation          (  19.335,   10.602)   10            
+70:4c:a5:60:82:89    RBBN-WIFI                      Weighted Centroid      (  18.364,    1.029)   14            
+70:4c:a5:60:82:89    RBBN-WIFI                      Top-K Centroid         (  17.300,    1.495)   14            
+70:4c:a5:60:82:89    RBBN-WIFI                      Triangulation          (   9.948,    5.753)   14            
+70:4c:a5:60:82:8a    Ribbon-Guest                   Weighted Centroid      (  18.946,    0.865)   10            
+70:4c:a5:60:82:8a    Ribbon-Guest                   Top-K Centroid         (  17.868,    1.240)   10            
+70:4c:a5:60:82:8a    Ribbon-Guest                   Triangulation          (  11.767,    6.581)   10            
+70:4c:a5:60:82:8b                                   Weighted Centroid      (  19.492,    0.667)   8             
+70:4c:a5:60:82:8b                                   Top-K Centroid         (  18.836,    0.879)   8             
+70:4c:a5:60:82:8b                                   Triangulation          (  12.999,    8.097)   8             
+70:4c:a5:60:84:38                                   Weighted Centroid      (  22.850,  -12.930)   11            
+70:4c:a5:60:84:38                                   Top-K Centroid         (  21.730,  -14.197)   11            
+70:4c:a5:60:84:38                                   Triangulation          (  17.061,  -30.535)   11            
+70:4c:a5:60:84:39    RBBN-WIFI                      Weighted Centroid      (  26.564,  -11.478)   12            
+70:4c:a5:60:84:39    RBBN-WIFI                      Top-K Centroid         (  27.016,  -13.002)   12            
+70:4c:a5:60:84:39    RBBN-WIFI                      Triangulation          (  18.634,   12.900)   12            
+70:4c:a5:60:84:3a    Ribbon-Guest                   Weighted Centroid      (  23.002,  -13.328)   12            
+70:4c:a5:60:84:3a    Ribbon-Guest                   Top-K Centroid         (  20.876,  -14.155)   12            
+70:4c:a5:60:84:3a    Ribbon-Guest                   Triangulation          (   7.652,  -25.717)   12            
+70:4c:a5:60:84:3b                                   Weighted Centroid      (  26.324,  -12.520)   10            
+70:4c:a5:60:84:3b                                   Top-K Centroid         (  27.525,  -12.966)   10            
+70:4c:a5:60:84:3b                                   Triangulation          (  20.591,   12.530)   10            
+70:4c:a5:60:88:a0                                   Weighted Centroid      (  15.922,   -7.910)   22            
+70:4c:a5:60:88:a0                                   Top-K Centroid         (  18.249,   -8.138)   22            
+70:4c:a5:60:88:a0                                   Triangulation          (  20.323,   12.408)   22            
+70:4c:a5:60:88:a1    RBBN-WIFI                      Weighted Centroid      (  14.375,   -7.300)   24            
+70:4c:a5:60:88:a1    RBBN-WIFI                      Top-K Centroid         (  16.786,   -7.525)   24            
+70:4c:a5:60:88:a1    RBBN-WIFI                      Triangulation          (  15.769,  -29.645)   24            
+70:4c:a5:60:88:a2    Ribbon-Guest                   Weighted Centroid      (  13.665,   -7.400)   22            
+70:4c:a5:60:88:a2    Ribbon-Guest                   Top-K Centroid         (  11.248,   -6.713)   22            
+70:4c:a5:60:88:a2    Ribbon-Guest                   Triangulation          (   5.701,    2.311)   22            
+70:4c:a5:60:88:a3                                   Weighted Centroid      (  16.393,   -8.641)   18            
+70:4c:a5:60:88:a3                                   Top-K Centroid         (  19.247,   -9.595)   18            
+70:4c:a5:60:88:a3                                   Triangulation          (  21.795,   10.106)   18            
+70:4c:a5:60:89:18                                   Weighted Centroid      (  14.509,   -0.849)   12            
+70:4c:a5:60:89:18                                   Top-K Centroid         (  16.670,    0.293)   12            
+70:4c:a5:60:89:18                                   Triangulation          (  25.549,  -29.169)   12            
+70:4c:a5:60:89:19    RBBN-WIFI                      Weighted Centroid      (   8.762,   -0.823)   4             
+70:4c:a5:60:89:19    RBBN-WIFI                      Top-K Centroid         (   8.324,   -0.914)   4             
+70:4c:a5:60:89:19    RBBN-WIFI                      Triangulation          ( -10.915,   -4.191)   4             
+70:4c:a5:60:89:1a    Ribbon-Guest                   Weighted Centroid      (  10.395,   -1.140)   17            
+70:4c:a5:60:89:1a    Ribbon-Guest                   Top-K Centroid         (  10.478,   -0.530)   17            
+70:4c:a5:60:89:1a    Ribbon-Guest                   Triangulation          (  27.566,  -22.963)   17            
+70:4c:a5:60:89:1b                                   Weighted Centroid      (  10.216,   -0.098)   9             
+70:4c:a5:60:89:1b                                   Top-K Centroid         (   9.387,   -0.577)   9             
+70:4c:a5:60:89:1b                                   Triangulation          (   9.679,   30.214)   9             
+70:4c:a5:60:89:d8                                   Weighted Centroid      (  -2.889,   -3.358)   12            
+70:4c:a5:60:89:d8                                   Top-K Centroid         (  -4.201,   -3.735)   12            
+70:4c:a5:60:89:d8                                   Triangulation          ( -21.744,  -25.183)   12            
+70:4c:a5:60:89:d9    RBBN-WIFI                      Weighted Centroid      (  -1.408,   -3.420)   16            
+70:4c:a5:60:89:d9    RBBN-WIFI                      Top-K Centroid         (  -5.746,   -3.313)   16            
+70:4c:a5:60:89:d9    RBBN-WIFI                      Triangulation          ( -27.496,  -24.934)   16            
+70:4c:a5:60:89:da    Ribbon-Guest                   Weighted Centroid      (  -1.460,   -2.994)   15            
+70:4c:a5:60:89:da    Ribbon-Guest                   Top-K Centroid         (  -5.249,   -2.524)   15            
+70:4c:a5:60:89:da    Ribbon-Guest                   Triangulation          ( -33.097,  -16.604)   15            
+70:4c:a5:60:89:db                                   Weighted Centroid      (  -3.036,   -0.825)   14            
+70:4c:a5:60:89:db                                   Top-K Centroid         (  -5.481,    0.471)   14            
+70:4c:a5:60:89:db                                   Triangulation          ( -25.969,   20.156)   14            
+70:4c:a5:60:8a:98                                   Weighted Centroid      (   3.361,    0.471)   15            
+70:4c:a5:60:8a:98                                   Top-K Centroid         (   3.255,    0.862)   15            
+70:4c:a5:60:8a:98                                   Triangulation          (   1.681,  -23.255)   15            
+70:4c:a5:60:8a:99    RBBN-WIFI                      Weighted Centroid      (   1.929,   -0.476)   15            
+70:4c:a5:60:8a:99    RBBN-WIFI                      Top-K Centroid         (   3.005,    0.144)   15            
+70:4c:a5:60:8a:99    RBBN-WIFI                      Triangulation          (  17.572,  -15.007)   15            
+70:4c:a5:60:8a:9a    Ribbon-Guest                   Weighted Centroid      (   2.017,   -1.455)   19            
+70:4c:a5:60:8a:9a    Ribbon-Guest                   Top-K Centroid         (   0.827,   -1.791)   19            
+70:4c:a5:60:8a:9a    Ribbon-Guest                   Triangulation          (  -5.989,   28.658)   19            
+70:4c:a5:60:8a:9b                                   Weighted Centroid      (   1.542,    0.032)   10            
+70:4c:a5:60:8a:9b                                   Top-K Centroid         (   3.159,    0.565)   10            
+70:4c:a5:60:8a:9b                                   Triangulation          (  12.551,   22.543)   10            
+70:4c:a5:60:8c:48                                   Weighted Centroid      (   7.428,   -7.173)   11            
+70:4c:a5:60:8c:48                                   Top-K Centroid         (   6.076,   -6.426)   11            
+70:4c:a5:60:8c:48                                   Triangulation          (  -7.200,  -22.970)   11            
+70:4c:a5:60:8c:49    RBBN-WIFI                      Weighted Centroid      (   6.012,   -6.405)   20            
+70:4c:a5:60:8c:49    RBBN-WIFI                      Top-K Centroid         (   2.524,   -5.397)   20            
+70:4c:a5:60:8c:49    RBBN-WIFI                      Triangulation          (  -2.661,  -33.153)   20            
+70:4c:a5:60:8c:4a    Ribbon-Guest                   Weighted Centroid      (  12.528,   -7.751)   14            
+70:4c:a5:60:8c:4a    Ribbon-Guest                   Top-K Centroid         (  14.973,   -8.612)   14            
+70:4c:a5:60:8c:4a    Ribbon-Guest                   Triangulation          (  -0.356,  -40.914)   14            
+70:4c:a5:60:8c:4b                                   Weighted Centroid      (   8.170,   -7.494)   16            
+70:4c:a5:60:8c:4b                                   Top-K Centroid         (   9.646,   -8.526)   16            
+70:4c:a5:60:8c:4b                                   Triangulation          (   6.184,  -43.907)   16            
+70:4c:a5:64:ad:a8    Ribbon-Guest                   Weighted Centroid      (  30.472,   -8.084)   10            
+70:4c:a5:64:ad:a8    Ribbon-Guest                   Top-K Centroid         (  31.460,   -8.721)   10            
+70:4c:a5:64:ad:a8    Ribbon-Guest                   Triangulation          (  54.007,  -17.504)   10            
+70:4c:a5:64:ad:a9    RBBN-WIFI                      Weighted Centroid      (  30.781,   -7.014)   10            
+70:4c:a5:64:ad:a9    RBBN-WIFI                      Top-K Centroid         (  31.354,   -6.467)   10            
+70:4c:a5:64:ad:a9    RBBN-WIFI                      Triangulation          (   9.694,   -5.127)   10            
+70:4c:a5:64:ad:ab                                   Weighted Centroid      (  31.047,   -6.406)   7             
+70:4c:a5:64:ad:ab                                   Top-K Centroid         (  31.456,   -6.641)   7             
+70:4c:a5:64:ad:ab                                   Triangulation          (  47.478,   -7.765)   7             
+70:4c:a5:64:be:10    SYNERGY-Guest                  Weighted Centroid      (  10.095,   -6.108)   26            
+70:4c:a5:64:be:10    SYNERGY-Guest                  Top-K Centroid         (  11.656,   -6.653)   26            
+70:4c:a5:64:be:10    SYNERGY-Guest                  Triangulation          (   9.465,   -3.885)   26            
+70:4c:a5:64:be:15    SYNERGY-Mng                    Weighted Centroid      (   0.335,   -4.880)   31            
+70:4c:a5:64:be:15    SYNERGY-Mng                    Top-K Centroid         (  -0.194,   -4.859)   31            
+70:4c:a5:64:be:15    SYNERGY-Mng                    Triangulation          (   0.271,   -3.540)   31            
+8c:fd:de:15:26:94    EnterB7                        Weighted Centroid      (  -1.892,   -2.210)   12            
+8c:fd:de:15:26:94    EnterB7                        Top-K Centroid         (  -4.111,   -1.041)   12            
+8c:fd:de:15:26:94    EnterB7                        Triangulation          ( -27.889,   49.202)   12            
+98:de:d0:d0:b0:f0                                   Weighted Centroid      (  27.874,   -5.150)   18            
+98:de:d0:d0:b0:f0                                   Top-K Centroid         (  29.722,   -5.958)   18            
+98:de:d0:d0:b0:f0                                   Triangulation          (  18.453,  -13.813)   18            
+a2:9f:10:93:53:a3    DIRECT-P5Xerox (R) B235 MF-5cac Weighted Centroid      (  25.225,  -10.843)   22            
+a2:9f:10:93:53:a3    DIRECT-P5Xerox (R) B235 MF-5cac Top-K Centroid         (  26.587,  -12.025)   22            
+a2:9f:10:93:53:a3    DIRECT-P5Xerox (R) B235 MF-5cac Triangulation          (  25.258,    1.728)   22            
+a6:6b:b6:0f:39:76    DIRECT-EHXRH-LAP-65msV2        Weighted Centroid      (   4.635,   -5.550)   16            
+a6:6b:b6:0f:39:76    DIRECT-EHXRH-LAP-65msV2        Top-K Centroid         (   4.960,   -5.627)   16            
+a6:6b:b6:0f:39:76    DIRECT-EHXRH-LAP-65msV2        Triangulation          (   5.416,   -2.982)   16            
+aa:8e:83:15:c4:3d    Galaxy_1395                    Weighted Centroid      (   5.125,   -1.543)   27            
+aa:8e:83:15:c4:3d    Galaxy_1395                    Top-K Centroid         (   4.919,    0.122)   27            
+aa:8e:83:15:c4:3d    Galaxy_1395                    Triangulation          (  -2.291,   -1.799)   27            
+aa:8e:83:15:c4:3d    Galaxy_1395                    GP Regression          (   5.220,    0.494)   27            
+b0:35:9f:8a:3a:a9    unitree-laptop                 Weighted Centroid      (  15.412,   -7.328)   24            
+b0:35:9f:8a:3a:a9    unitree-laptop                 Top-K Centroid         (  14.881,   -6.988)   24            
+b0:35:9f:8a:3a:a9    unitree-laptop                 Triangulation          (  11.910,   -7.157)   24            
+b0:35:9f:8a:3a:a9    unitree-laptop                 GP Regression          (  16.179,   -7.737)   24            
+ca:c9:a3:8a:0d:e6    ESP-8A0DE6                     Weighted Centroid      (  -7.120,    0.103)   3             
+ca:c9:a3:8a:0d:e6    ESP-8A0DE6                     Top-K Centroid         (  -7.049,    0.316)   3             
+ca:c9:a3:8a:0d:e6    ESP-8A0DE6                     Triangulation          (  39.423,    9.182)   3             
+e2:85:4d:e1:75:04    [LG_Refrigerator]7504          Weighted Centroid      (  22.873,  -13.273)   9             
+e2:85:4d:e1:75:04    [LG_Refrigerator]7504          Top-K Centroid         (  21.871,  -14.012)   9             
+e2:85:4d:e1:75:04    [LG_Refrigerator]7504          Triangulation          (   0.761,  -43.193)   9             
+e4:6f:13:71:c7:2a    ECI-BS-LAB                     Weighted Centroid      (  20.644,    0.281)   18            
+e4:6f:13:71:c7:2a    ECI-BS-LAB                     Top-K Centroid         (  20.042,    0.552)   18            
+e4:6f:13:71:c7:2a    ECI-BS-LAB                     Triangulation          (  21.352,    5.380)   18            
+fc:ec:da:f1:38:f0    liftads - lift212-AC-LR        Weighted Centroid      (  -5.645,   -2.806)   5             
+fc:ec:da:f1:38:f0    liftads - lift212-AC-LR        Top-K Centroid         (  -7.645,   -3.207)   5             
+fc:ec:da:f1:38:f0    liftads - lift212-AC-LR        Triangulation          ( -46.911,  -21.343)   5             

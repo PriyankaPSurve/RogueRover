@@ -1,0 +1,74 @@
+ssid,bssid,vendor,locally_admin,n_obs,max_rssi_dbm,rogue_score,rogue_flagged,reasons
+AndroidAP1c2e,56:c4:5f:ed:aa:9a,Unknown,True,1,-77.0,2.5,True,locally-administered (randomized) MAC address; hotspot SSID pattern matched: 'AndroidAP1c2e'
+Galaxy_1395,aa:8e:83:15:c4:3d,Unknown,True,26,-47.0,2.5,True,locally-administered (randomized) MAC address; hotspot SSID pattern matched: 'Galaxy_1395'
+Galaxy F62e1f3,6a:84:4f:ff:e4:0d,Unknown,True,23,-54.0,2.5,True,locally-administered (randomized) MAC address; hotspot SSID pattern matched: 'Galaxy F62e1f3'
+YGgalaxy,f6:cb:9f:ed:f3:75,Unknown,True,14,-64.0,1.5,True,locally-administered (randomized) MAC address
+ESP-8A0DE6,ca:c9:a3:8a:0d:e6,Unknown,True,3,-84.0,1.5,True,locally-administered (randomized) MAC address
+DIRECT-85-HP OfficeJet Pro 7740,5e:60:ba:4a:ad:85,Unknown,True,3,-76.0,0.5,True,locally-administered (randomized) MAC address; known infrastructure SSID: 'DIRECT-85-HP OfficeJet Pro 7740'
+DIRECT-0C-HP Laser 137fnw,32:13:8b:5e:8d:0c,Unknown,True,35,-37.0,0.5,True,locally-administered (randomized) MAC address; known infrastructure SSID: 'DIRECT-0C-HP Laser 137fnw'
+DIRECT-P5Xerox (R) B235 MF-5cac,a2:9f:10:93:53:a3,Unknown,True,12,-57.0,0.5,True,locally-administered (randomized) MAC address; known infrastructure SSID: 'DIRECT-P5Xerox (R) B235 MF-5cac'
+BOON_1469DF,4c:bc:98:14:69:df,JSC NIC,False,13,-72.0,0.0,False,—
+Supported rates: 1.0* 2.0* 5.5* 11.0* 6.0 9.0 12.0 18.0,70:4c:a5:60:88:a3,"Fortinet, Inc.",False,14,-64.0,0.0,False,—
+Supported rates: 1.0* 2.0* 5.5* 11.0* 6.0 9.0 12.0 18.0,70:4c:a5:60:8c:4b,"Fortinet, Inc.",False,6,-76.0,0.0,False,—
+Supported rates: 1.0* 2.0* 5.5* 11.0* 6.0 9.0 12.0 18.0,70:4c:a5:60:8c:48,"Fortinet, Inc.",False,10,-76.0,0.0,False,—
+Supported rates: 1.0* 2.0* 5.5* 11.0* 6.0 9.0 12.0 18.0,70:4c:a5:60:8a:9b,"Fortinet, Inc.",False,6,-76.0,0.0,False,—
+Supported rates: 1.0* 2.0* 5.5* 11.0* 6.0 9.0 12.0 18.0,70:4c:a5:60:89:d8,"Fortinet, Inc.",False,15,-68.0,0.0,False,—
+HILANBR,14:ae:db:be:c2:f2,VTech Telecommunications Ltd.,False,13,-68.0,0.0,False,—
+Supported rates: 1.0* 2.0* 5.5* 11.0* 6.0 9.0 12.0 18.0,70:4c:a5:60:8a:98,"Fortinet, Inc.",False,9,-76.0,0.0,False,—
+EnterB7,8c:fd:de:15:26:94,Sagemcom Broadband SAS,False,9,-76.0,0.0,False,—
+Supported rates: 1.0* 2.0* 5.5* 11.0* 6.0 9.0 12.0 18.0,70:4c:a5:60:82:8b,"Fortinet, Inc.",False,7,-56.0,0.0,False,—
+Supported rates: 1.0* 2.0* 5.5* 11.0* 6.0 9.0 12.0 18.0,70:4c:a5:60:89:18,"Fortinet, Inc.",False,13,-68.0,0.0,False,—
+Supported rates: 1.0* 2.0* 5.5* 11.0* 6.0 9.0 12.0 18.0,70:4c:a5:60:88:a0,"Fortinet, Inc.",False,18,-60.0,0.0,False,—
+Supported rates: 1.0* 2.0* 5.5* 11.0* 6.0 9.0 12.0 18.0,70:4c:a5:60:84:3b,"Fortinet, Inc.",False,11,-64.0,0.0,False,—
+Supported rates: 1.0* 2.0* 5.5* 11.0* 6.0 9.0 12.0 18.0,70:4c:a5:60:6a:8b,"Fortinet, Inc.",False,6,-84.0,0.0,False,—
+Supported rates: 1.0* 2.0* 5.5* 11.0* 6.0 9.0 12.0 18.0,70:4c:a5:60:84:38,"Fortinet, Inc.",False,14,-71.0,0.0,False,—
+Supported rates: 1.0* 2.0* 5.5* 11.0* 6.0 9.0 12.0 18.0,70:4c:a5:60:82:88,"Fortinet, Inc.",False,5,-60.0,0.0,False,—
+Supported rates: 1.0* 2.0* 5.5* 11.0* 6.0 9.0 12.0 18.0,70:4c:a5:60:89:db,"Fortinet, Inc.",False,14,-70.0,0.0,False,—
+Supported rates: 6.0* 9.0 12.0* 18.0 24.0* 36.0 48.0 54.0,70:4c:a5:64:ad:ab,"Fortinet, Inc.",False,6,-64.0,0.0,False,—
+Supported rates: 1.0* 2.0* 5.5* 11.0* 6.0 9.0 12.0 18.0,70:4c:a5:60:89:1b,"Fortinet, Inc.",False,11,-68.0,0.0,False,—
+ECI-BS-LAB,e4:6f:13:71:c7:2a,D-Link International,False,15,-61.0,-0.5,False,infrastructure vendor: D-Link International
+yoyonet,28:ee:52:33:6f:70,"TP-LINK TECHNOLOGIES CO.,LTD.",False,20,-52.0,-0.5,False,"infrastructure vendor: TP-LINK TECHNOLOGIES CO.,LTD."
+CBG,10:62:eb:75:5f:96,D-Link International,False,28,-56.0,-0.5,False,infrastructure vendor: D-Link International
+TP-Link_4D4E,d8:0d:17:7f:4d:4e,"TP-LINK TECHNOLOGIES CO.,LTD.",False,7,-80.0,-0.5,False,"infrastructure vendor: TP-LINK TECHNOLOGIES CO.,LTD."
+liftads - lift212-AC-LR,fc:ec:da:f1:38:f0,Ubiquiti Inc,False,4,-76.0,-0.5,False,infrastructure vendor: Ubiquiti Inc
+DellEfficiency_Guest,e4:a4:1c:7c:79:41,"Cisco Systems, Inc",False,2,-84.0,-0.5,False,"infrastructure vendor: Cisco Systems, Inc"
+Supported rates: 1.0* 2.0* 5.5* 11.0* 6.0 9.0 12.0 18.0,98:de:d0:d0:b0:f0,"TP-LINK TECHNOLOGIES CO.,LTD.",False,19,-56.0,-0.5,False,"infrastructure vendor: TP-LINK TECHNOLOGIES CO.,LTD."
+ECI Building 4-2,48:ee:0c:3e:af:e4,D-Link International,False,27,-67.0,-0.5,False,infrastructure vendor: D-Link International
+RBBN-WIFI,70:4c:a5:60:84:39,"Fortinet, Inc.",False,17,-64.0,-1.0,False,known infrastructure SSID: 'RBBN-WIFI'
+Ribbon-Guest,70:4c:a5:64:ad:a8,"Fortinet, Inc.",False,9,-64.0,-1.0,False,known infrastructure SSID: 'Ribbon-Guest'
+RBBN-WIFI,70:4c:a5:60:89:19,"Fortinet, Inc.",False,16,-72.0,-1.0,False,known infrastructure SSID: 'RBBN-WIFI'
+RBBN-WIFI,70:4c:a5:60:88:a1,"Fortinet, Inc.",False,15,-67.0,-1.0,False,known infrastructure SSID: 'RBBN-WIFI'
+LNWork,04:01:a1:90:f9:b8,"Fortinet, Inc.",False,13,-65.0,-1.0,False,known infrastructure SSID: 'LNWork'
+DIRECT-A2-HP DeskJet 2800 series,2c:58:b9:08:f0:a3,HP Inc.,False,26,-57.0,-1.0,False,known infrastructure SSID: 'DIRECT-A2-HP DeskJet 2800 series'
+RBBN-WIFI,70:4c:a5:60:6a:89,"Fortinet, Inc.",False,4,-80.0,-1.0,False,known infrastructure SSID: 'RBBN-WIFI'
+SYNERGY-Mng,70:4c:a5:64:be:15,"Fortinet, Inc.",False,28,-48.0,-1.0,False,known infrastructure SSID: 'SYNERGY-Mng'
+SYNERGY-Guest,70:4c:a5:64:be:10,"Fortinet, Inc.",False,28,-48.0,-1.0,False,known infrastructure SSID: 'SYNERGY-Guest'
+RBBN-WIFI,70:4c:a5:60:82:89,"Fortinet, Inc.",False,7,-62.0,-1.0,False,known infrastructure SSID: 'RBBN-WIFI'
+Ribbon-Guest,70:4c:a5:60:8c:4a,"Fortinet, Inc.",False,10,-76.0,-1.0,False,known infrastructure SSID: 'Ribbon-Guest'
+Ribbon-Guest,70:4c:a5:60:8a:9a,"Fortinet, Inc.",False,13,-71.0,-1.0,False,known infrastructure SSID: 'Ribbon-Guest'
+Ribbon-Guest,70:4c:a5:60:89:da,"Fortinet, Inc.",False,15,-68.0,-1.0,False,known infrastructure SSID: 'Ribbon-Guest'
+Ribbon-Guest,70:4c:a5:60:89:1a,"Fortinet, Inc.",False,19,-73.0,-1.0,False,known infrastructure SSID: 'Ribbon-Guest'
+Ribbon-Guest,70:4c:a5:60:88:a2,"Fortinet, Inc.",False,16,-67.0,-1.0,False,known infrastructure SSID: 'Ribbon-Guest'
+Ribbon-Guest,70:4c:a5:60:84:3a,"Fortinet, Inc.",False,14,-70.0,-1.0,False,known infrastructure SSID: 'Ribbon-Guest'
+Ribbon-Guest,70:4c:a5:60:82:8a,"Fortinet, Inc.",False,10,-63.0,-1.0,False,known infrastructure SSID: 'Ribbon-Guest'
+Ribbon-Guest,70:4c:a5:60:6a:8a,"Fortinet, Inc.",False,5,-80.0,-1.0,False,known infrastructure SSID: 'Ribbon-Guest'
+RBBN-WIFI,70:4c:a5:64:ad:a9,"Fortinet, Inc.",False,5,-64.0,-1.0,False,known infrastructure SSID: 'RBBN-WIFI'
+RBBN-WIFI,70:4c:a5:60:8c:49,"Fortinet, Inc.",False,10,-76.0,-1.0,False,known infrastructure SSID: 'RBBN-WIFI'
+RBBN-WIFI,70:4c:a5:60:8a:99,"Fortinet, Inc.",False,10,-76.0,-1.0,False,known infrastructure SSID: 'RBBN-WIFI'
+RBBN-WIFI,70:4c:a5:60:89:d9,"Fortinet, Inc.",False,16,-68.0,-1.0,False,known infrastructure SSID: 'RBBN-WIFI'
+DIRECT-25-HP Smart Tank 580-590,00:04:ea:3c:79:f2,Hewlett Packard,False,2,-80.0,-1.5,False,infrastructure vendor: Hewlett Packard; known infrastructure SSID: 'DIRECT-25-HP Smart Tank 580-590'
+BGU-WIFI,00:a3:8e:67:9b:c0,"Cisco Systems, Inc",False,9,-41.0,-1.5,False,"infrastructure vendor: Cisco Systems, Inc; known infrastructure SSID: 'BGU-WIFI'"
+BGU-WIFI,4c:77:6d:dd:66:40,"Cisco Systems, Inc",False,10,-42.0,-1.5,False,"infrastructure vendor: Cisco Systems, Inc; known infrastructure SSID: 'BGU-WIFI'"
+BGU-WIFI,4c:77:6d:dd:ae:40,"Cisco Systems, Inc",False,18,-52.0,-1.5,False,"infrastructure vendor: Cisco Systems, Inc; known infrastructure SSID: 'BGU-WIFI'"
+SOP,4c:77:6d:dd:ae:42,"Cisco Systems, Inc",False,25,-47.0,-1.5,False,"infrastructure vendor: Cisco Systems, Inc; known infrastructure SSID: 'SOP'"
+SOP,4c:77:6d:dd:66:42,"Cisco Systems, Inc",False,14,-42.0,-1.5,False,"infrastructure vendor: Cisco Systems, Inc; known infrastructure SSID: 'SOP'"
+SOP,00:a3:8e:67:9b:c2,"Cisco Systems, Inc",False,12,-48.0,-1.5,False,"infrastructure vendor: Cisco Systems, Inc; known infrastructure SSID: 'SOP'"
+eduroam,00:a3:8e:67:9b:c1,"Cisco Systems, Inc",False,13,-48.0,-1.5,False,"infrastructure vendor: Cisco Systems, Inc; known infrastructure SSID: 'eduroam'"
+eduroam,4c:77:6d:dd:ae:41,"Cisco Systems, Inc",False,22,-47.0,-1.5,False,"infrastructure vendor: Cisco Systems, Inc; known infrastructure SSID: 'eduroam'"
+eduroam,4c:77:6d:dd:66:41,"Cisco Systems, Inc",False,12,-42.0,-1.5,False,"infrastructure vendor: Cisco Systems, Inc; known infrastructure SSID: 'eduroam'"
+iotred,00:a3:8e:67:9b:ca,"Cisco Systems, Inc",False,13,-48.0,-1.5,False,"infrastructure vendor: Cisco Systems, Inc; known infrastructure SSID: 'iotred'"
+iotred,4c:77:6d:dd:66:4a,"Cisco Systems, Inc",False,12,-43.0,-1.5,False,"infrastructure vendor: Cisco Systems, Inc; known infrastructure SSID: 'iotred'"
+just4visitors,00:a3:8e:67:9b:c3,"Cisco Systems, Inc",False,13,-48.0,-1.5,False,"infrastructure vendor: Cisco Systems, Inc; known infrastructure SSID: 'just4visitors'"
+iotred,4c:77:6d:dd:ae:4a,"Cisco Systems, Inc",False,25,-47.0,-1.5,False,"infrastructure vendor: Cisco Systems, Inc; known infrastructure SSID: 'iotred'"
+just4visitors,4c:77:6d:dd:ae:43,"Cisco Systems, Inc",False,25,-47.0,-1.5,False,"infrastructure vendor: Cisco Systems, Inc; known infrastructure SSID: 'just4visitors'"
+just4visitors,4c:77:6d:dd:66:43,"Cisco Systems, Inc",False,14,-43.0,-1.5,False,"infrastructure vendor: Cisco Systems, Inc; known infrastructure SSID: 'just4visitors'"
